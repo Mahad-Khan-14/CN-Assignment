@@ -1,0 +1,7 @@
+scenario,protocol,transmitted,retransmissions,delivered,elapsed_s,throughput_pps
+A Reliable,GBN,200,0,200,25.212,7.933
+A Reliable,SR,200,0,200,25.212,7.933
+B Loss 0.10,GBN,288,88,200,53.884,3.712
+B Loss 0.10,SR,246,46,200,52.74,3.792
+C Mixed,GBN,347,147,200,78.213,2.557
+C Mixed,SR,251,51,200,51.602,3.876
