@@ -71,7 +71,7 @@ Assumption: ACK 1 returns long before pkt 2's timer expires (RTT 0.5 s vs timeou
 |17| |6, 7, 8, 9|each in order, deliver|ACK 6, 7, 8, 9|[6-9]|done|
 |18|ACKs 6-9 rcvd: all delivered|...|...|...|empty|done|
 
-**Retransmissions:** GBN retransmits **4** packets (2, 3, 4, 5); SR retransmits **1** (pkt 2). GBN's receiver discarded the good packets 3, 4, 5 as out of order and has only a cumulative ACK, so the sender cannot know they arrived and must resend the whole outstanding window. SR buffered 3, 4, 5 and ACKed them individually, so only the lost packet is resent. *(If your instructor's key assumes pkt 5 was not yet sent when the timer fired, the counts are 3 vs 1 - state your assumption.)*
+**Retransmissions:** GBN retransmits **4** packets (2, 3, 4, 5); SR retransmits **1** (pkt 2). GBN's receiver discarded the good packets 3, 4, 5 as out of order and has only a cumulative ACK, so the sender cannot know they arrived and must resend the whole outstanding window. SR buffered 3, 4, 5 and ACKed them individually, so only the lost packet is resent. 
 
 ## 4. Results (Task 4) - 200 packets, N = 4, k = 3, seed = 0961
 | Scenario | Protocol | Transmitted | Retrans. | Delivered | Elapsed (s) | Throughput (pkt/s) |
@@ -97,6 +97,7 @@ Assumption: ACK 1 returns long before pkt 2's timer expires (RTT 0.5 s vs timeou
 Sender window sends 0 1 2 3 4        Receiver accepts all, delivers, window -> [5 6 7 0 1]
 All ACKs (0-4) are LOST
 Sender times out, retransmits OLD pkt 0
-Receiver: seq 0 is inside its new window [5 6 7 0 1] -> accepts it as NEW packet 0   (WRONG: duplicate delivered as new data)
+Receiver: seq 0 is inside its new window [5 6 7 0 1] -> accepts it as NEW packet 0   
+(WRONG: duplicate delivered as new data)
 ```
 With N = 4 the receiver's new window is [4 5 6 7], which does not contain 0, so the old copy is recognised as a duplicate and just re-ACKed.
