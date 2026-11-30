@@ -1,7 +1,7 @@
 # CS3001 Assignment 2 - Reliable Transfer for a Disaster-Response Network
-Name: M.Mahad Khan
-Section: BCS-5C
-Roll No: 24K-0961  Seed: 0961 (= 961)
+- Name: M.Mahad Khan
+- Section: BCS-5C
+- Roll No: 24K-0961  Seed: 0961 (= 961)
 
 
 ## 1. Approach and implementation
