@@ -1,13 +1,15 @@
 # CS3001 Assignment 2 - Reliable Transfer for a Disaster-Response Network
 - Name: M.Mahad Khan
 - Section: BCS-5C
-- Roll No: 24K-0961  Seed: 0961 (= 961)
+- Roll No: 24K-0961  
+- Seed: 0961 (= 961)
 
 
 ## 1. Approach and implementation
-A self-written discrete-event simulator (priority queue of arrival/timeout events) connects a sender and receiver through an unreliable channel. Each data packet and ACK is independently lost, corrupted (a bit flip caught by a 16-bit Internet checksum) or delayed (+0.15-0.65 s). Link: R = 2 Mbps, L = 8000 bits (4 ms), RTT = 0.5 s.
-**GBN:** `base`, `nextseqnum`, one timer for the oldest unACKed packet, cumulative ACKs; receiver keeps `expectedseqnum`, discards out-of-order packets and repeats the last cumulative ACK; timeout resends every outstanding packet.
-**SR:** sender `base`/`nextseqnum` with a timer per packet and individual ACKs; receiver `rcv_base` window buffers out-of-order packets, ACKs each one, delivers in order; timeout resends only that packet. Sequence numbers wrap mod 2^k; a max-packet-lifetime guard (see README) removes stale copies. Every run verifies the delivered data against the original.
+A self-written discrete-event simulator (priority queue of arrival/timeout events) connects a sender and receiver through an unreliable channel. Each data packet and ACK is independently lost, corrupted (a bit flip caught by a 16-bit Internet checksum) or delayed (+0.15-0.65 s). 
+#### Link: R = 2 Mbps, L = 8000 bits (4 ms), RTT = 0.5 s.
+#### **GBN:** `base`, `nextseqnum`, one timer for the oldest unACKed packet, cumulative ACKs; receiver keeps `expectedseqnum`, discards out-of-order packets and repeats the last cumulative ACK; timeout resends every outstanding packet.
+#### **SR:** sender `base`/`nextseqnum` with a timer per packet and individual ACKs; receiver `rcv_base` window buffers out-of-order packets, ACKs each one, delivers in order; timeout resends only that packet. Sequence numbers wrap mod 2^k; a max-packet-lifetime guard (see README) removes stale copies. Every run verifies the delivered data against the original.
 
 ## 2. Task 1 - Scenario and protocol decision
 1. **Why reliability matters.** Casualty lists, supply requests and rescue assignments drive life-or-death decisions. A lost, corrupted or reordered packet could send a team to the wrong place, so every packet must arrive intact and in order.
