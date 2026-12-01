@@ -1,0 +1,1663 @@
+[   0.000s] START SR packets=200 N=4 k=3 loss=0.05 corr=0.05 delay=0.1 timeout=1.0
+[   0.000s] SEND pkt 0 (seq=0)
+[   0.000s] SEND pkt 1 (seq=1)
+[   0.000s] SEND pkt 2 (seq=2)
+[   0.000s] SEND pkt 3 (seq=3)
+[   0.000s] sender window=[0..3] base=0 nextseqnum=4
+[   0.254s] RECEIVER: pkt 0 inside window [rcv_base=0..+3] in order; individual ACK 0
+[   0.254s] SEND ACK 0
+[   0.254s] DELIVER to application: msg #0
+[   0.254s] RECEIVER: rcv_base=1
+[   0.258s] RECEIVER: pkt 1 inside window [rcv_base=1..+3] in order; individual ACK 1
+[   0.258s] SEND ACK 1
+[   0.258s] CHANNEL DELAY: ACK 1 +0.375s
+[   0.258s] DELIVER to application: msg #1
+[   0.258s] RECEIVER: rcv_base=2
+[   0.262s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[   0.262s] SEND ACK 2
+[   0.262s] DELIVER to application: msg #2
+[   0.262s] RECEIVER: rcv_base=3
+[   0.266s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[   0.266s] SEND ACK 3
+[   0.266s] DELIVER to application: msg #3
+[   0.266s] RECEIVER: rcv_base=4
+[   0.504s] SENDER: individual ACK 0 -> pkt 0 marked acknowledged
+[   0.504s] SEND pkt 4 (seq=4)
+[   0.504s] sender window=[1..4] base=1 nextseqnum=5
+[   0.512s] SENDER: individual ACK 2 -> pkt 2 marked acknowledged
+[   0.512s] sender window=[1..4] base=1 nextseqnum=5
+[   0.516s] SENDER: individual ACK 3 -> pkt 3 marked acknowledged
+[   0.516s] sender window=[1..4] base=1 nextseqnum=5
+[   0.758s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[   0.758s] SEND ACK 4
+[   0.758s] CHANNEL DELAY: ACK 4 +0.285s
+[   0.758s] DELIVER to application: msg #4
+[   0.758s] RECEIVER: rcv_base=5
+[   0.883s] SENDER: individual ACK 1 -> pkt 1 marked acknowledged
+[   0.883s] SEND pkt 5 (seq=5)
+[   0.883s] SEND pkt 6 (seq=6)
+[   0.883s] SEND pkt 7 (seq=7)
+[   0.883s] sender window=[4..7] base=4 nextseqnum=8
+[   1.137s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[   1.137s] SEND ACK 5
+[   1.137s] DELIVER to application: msg #5
+[   1.137s] RECEIVER: rcv_base=6
+[   1.141s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[   1.141s] SEND ACK 6
+[   1.141s] DELIVER to application: msg #6
+[   1.141s] RECEIVER: rcv_base=7
+[   1.145s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[   1.145s] SEND ACK 7
+[   1.145s] CHANNEL DELAY: ACK 7 +0.430s
+[   1.145s] DELIVER to application: msg #7
+[   1.145s] RECEIVER: rcv_base=0
+[   1.293s] SENDER: individual ACK 4 -> pkt 4 marked acknowledged
+[   1.293s] SEND pkt 8 (seq=0)
+[   1.293s] CHANNEL CORRUPTION: DATA 0 (bit flipped in transit)
+[   1.293s] sender window=[5..8] base=5 nextseqnum=9
+[   1.387s] SENDER: individual ACK 5 -> pkt 5 marked acknowledged
+[   1.387s] SEND pkt 9 (seq=1)
+[   1.387s] sender window=[6..9] base=6 nextseqnum=10
+[   1.391s] SENDER: individual ACK 6 -> pkt 6 marked acknowledged
+[   1.391s] SEND pkt 10 (seq=2)
+[   1.391s] CHANNEL LOSS: DATA 2
+[   1.391s] sender window=[7..10] base=7 nextseqnum=11
+[   1.547s] RECEIVER: pkt (seq=0) FAILED checksum; discarded
+[   1.641s] RECEIVER: pkt 1 inside window [rcv_base=0..+3] out of order -> BUFFER; individual ACK 1
+[   1.641s] SEND ACK 1
+[   1.641s] RECEIVER: rcv_base=0
+[   1.825s] SENDER: individual ACK 7 -> pkt 7 marked acknowledged
+[   1.825s] SEND pkt 11 (seq=3)
+[   1.825s] sender window=[8..11] base=8 nextseqnum=12
+[   1.891s] SENDER: individual ACK 1 -> pkt 9 marked acknowledged
+[   1.891s] sender window=[8..11] base=8 nextseqnum=12
+[   2.079s] RECEIVER: pkt 3 inside window [rcv_base=0..+3] out of order -> BUFFER; individual ACK 3
+[   2.079s] SEND ACK 3
+[   2.079s] CHANNEL CORRUPTION: ACK 3 (bit flipped in transit)
+[   2.079s] RECEIVER: rcv_base=0
+[   2.293s] TIMEOUT: pkt 8; Selective Repeat resends ONLY pkt 8
+[   2.293s] RETRANSMIT pkt 8 (seq=0)
+[   2.329s] SENDER: ACK (seq=7) FAILED checksum; ignored
+[   2.391s] TIMEOUT: pkt 10; Selective Repeat resends ONLY pkt 10
+[   2.391s] RETRANSMIT pkt 10 (seq=2)
+[   2.391s] CHANNEL DELAY: DATA 2 +0.629s
+[   2.547s] RECEIVER: pkt 0 inside window [rcv_base=0..+3] in order; individual ACK 0
+[   2.547s] SEND ACK 0
+[   2.547s] DELIVER to application: msg #8
+[   2.547s] DELIVER to application: msg #9
+[   2.547s] RECEIVER: rcv_base=2
+[   2.797s] SENDER: individual ACK 0 -> pkt 8 marked acknowledged
+[   2.797s] SEND pkt 12 (seq=4)
+[   2.797s] SEND pkt 13 (seq=5)
+[   2.797s] sender window=[10..13] base=10 nextseqnum=14
+[   2.825s] TIMEOUT: pkt 11; Selective Repeat resends ONLY pkt 11
+[   2.825s] RETRANSMIT pkt 11 (seq=3)
+[   3.051s] RECEIVER: pkt 4 inside window [rcv_base=2..+3] out of order -> BUFFER; individual ACK 4
+[   3.051s] SEND ACK 4
+[   3.051s] RECEIVER: rcv_base=2
+[   3.055s] RECEIVER: pkt 5 inside window [rcv_base=2..+3] out of order -> BUFFER; individual ACK 5
+[   3.055s] SEND ACK 5
+[   3.055s] RECEIVER: rcv_base=2
+[   3.079s] RECEIVER: pkt 3 inside window [rcv_base=2..+3] duplicate (already buffered); individual ACK 3
+[   3.079s] SEND ACK 3
+[   3.079s] RECEIVER: rcv_base=2
+[   3.274s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[   3.274s] SEND ACK 2
+[   3.274s] DELIVER to application: msg #10
+[   3.274s] DELIVER to application: msg #11
+[   3.274s] DELIVER to application: msg #12
+[   3.274s] DELIVER to application: msg #13
+[   3.274s] RECEIVER: rcv_base=6
+[   3.301s] SENDER: individual ACK 4 -> pkt 12 marked acknowledged
+[   3.301s] sender window=[10..13] base=10 nextseqnum=14
+[   3.305s] SENDER: individual ACK 5 -> pkt 13 marked acknowledged
+[   3.305s] sender window=[10..13] base=10 nextseqnum=14
+[   3.329s] SENDER: individual ACK 3 -> pkt 11 marked acknowledged
+[   3.329s] sender window=[10..13] base=10 nextseqnum=14
+[   3.391s] TIMEOUT: pkt 10; Selective Repeat resends ONLY pkt 10
+[   3.391s] RETRANSMIT pkt 10 (seq=2)
+[   3.524s] SENDER: individual ACK 2 -> pkt 10 marked acknowledged
+[   3.524s] SEND pkt 14 (seq=6)
+[   3.524s] SEND pkt 15 (seq=7)
+[   3.524s] SEND pkt 16 (seq=0)
+[   3.524s] SEND pkt 17 (seq=1)
+[   3.524s] sender window=[14..17] base=14 nextseqnum=18
+[   3.645s] RECEIVER: pkt 2 is from the previous window (already delivered); re-ACK
+[   3.645s] SEND ACK 2
+[   3.778s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[   3.778s] SEND ACK 6
+[   3.778s] DELIVER to application: msg #14
+[   3.778s] RECEIVER: rcv_base=7
+[   3.782s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[   3.782s] SEND ACK 7
+[   3.782s] DELIVER to application: msg #15
+[   3.782s] RECEIVER: rcv_base=0
+[   3.786s] RECEIVER: pkt 0 inside window [rcv_base=0..+3] in order; individual ACK 0
+[   3.786s] SEND ACK 0
+[   3.786s] DELIVER to application: msg #16
+[   3.786s] RECEIVER: rcv_base=1
+[   3.790s] RECEIVER: pkt 1 inside window [rcv_base=1..+3] in order; individual ACK 1
+[   3.790s] SEND ACK 1
+[   3.790s] DELIVER to application: msg #17
+[   3.790s] RECEIVER: rcv_base=2
+[   3.895s] SENDER: duplicate/stale ACK 2; ignored
+[   4.028s] SENDER: individual ACK 6 -> pkt 14 marked acknowledged
+[   4.028s] SEND pkt 18 (seq=2)
+[   4.028s] sender window=[15..18] base=15 nextseqnum=19
+[   4.032s] SENDER: individual ACK 7 -> pkt 15 marked acknowledged
+[   4.032s] SEND pkt 19 (seq=3)
+[   4.032s] sender window=[16..19] base=16 nextseqnum=20
+[   4.036s] SENDER: individual ACK 0 -> pkt 16 marked acknowledged
+[   4.036s] SEND pkt 20 (seq=4)
+[   4.036s] sender window=[17..20] base=17 nextseqnum=21
+[   4.040s] SENDER: individual ACK 1 -> pkt 17 marked acknowledged
+[   4.040s] SEND pkt 21 (seq=5)
+[   4.040s] CHANNEL DELAY: DATA 5 +0.529s
+[   4.040s] sender window=[18..21] base=18 nextseqnum=22
+[   4.282s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[   4.282s] SEND ACK 2
+[   4.282s] DELIVER to application: msg #18
+[   4.282s] RECEIVER: rcv_base=3
+[   4.286s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[   4.286s] SEND ACK 3
+[   4.286s] DELIVER to application: msg #19
+[   4.286s] RECEIVER: rcv_base=4
+[   4.290s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[   4.290s] SEND ACK 4
+[   4.290s] DELIVER to application: msg #20
+[   4.290s] RECEIVER: rcv_base=5
+[   4.532s] SENDER: individual ACK 2 -> pkt 18 marked acknowledged
+[   4.532s] SEND pkt 22 (seq=6)
+[   4.532s] sender window=[19..22] base=19 nextseqnum=23
+[   4.536s] SENDER: individual ACK 3 -> pkt 19 marked acknowledged
+[   4.536s] SEND pkt 23 (seq=7)
+[   4.536s] sender window=[20..23] base=20 nextseqnum=24
+[   4.540s] SENDER: individual ACK 4 -> pkt 20 marked acknowledged
+[   4.540s] SEND pkt 24 (seq=0)
+[   4.540s] sender window=[21..24] base=21 nextseqnum=25
+[   4.786s] RECEIVER: pkt 6 inside window [rcv_base=5..+3] out of order -> BUFFER; individual ACK 6
+[   4.786s] SEND ACK 6
+[   4.786s] RECEIVER: rcv_base=5
+[   4.790s] RECEIVER: pkt 7 inside window [rcv_base=5..+3] out of order -> BUFFER; individual ACK 7
+[   4.790s] SEND ACK 7
+[   4.790s] RECEIVER: rcv_base=5
+[   4.794s] RECEIVER: pkt 0 inside window [rcv_base=5..+3] out of order -> BUFFER; individual ACK 0
+[   4.794s] SEND ACK 0
+[   4.794s] RECEIVER: rcv_base=5
+[   4.823s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[   4.823s] SEND ACK 5
+[   4.823s] DELIVER to application: msg #21
+[   4.823s] DELIVER to application: msg #22
+[   4.823s] DELIVER to application: msg #23
+[   4.823s] DELIVER to application: msg #24
+[   4.823s] RECEIVER: rcv_base=1
+[   5.036s] SENDER: individual ACK 6 -> pkt 22 marked acknowledged
+[   5.036s] sender window=[21..24] base=21 nextseqnum=25
+[   5.040s] SENDER: individual ACK 7 -> pkt 23 marked acknowledged
+[   5.040s] sender window=[21..24] base=21 nextseqnum=25
+[   5.040s] TIMEOUT: pkt 21; Selective Repeat resends ONLY pkt 21
+[   5.040s] RETRANSMIT pkt 21 (seq=5)
+[   5.044s] SENDER: individual ACK 0 -> pkt 24 marked acknowledged
+[   5.044s] sender window=[21..24] base=21 nextseqnum=25
+[   5.073s] SENDER: individual ACK 5 -> pkt 21 marked acknowledged
+[   5.073s] SEND pkt 25 (seq=1)
+[   5.073s] SEND pkt 26 (seq=2)
+[   5.073s] SEND pkt 27 (seq=3)
+[   5.073s] CHANNEL DELAY: DATA 3 +0.548s
+[   5.073s] SEND pkt 28 (seq=4)
+[   5.073s] sender window=[25..28] base=25 nextseqnum=29
+[   5.294s] RECEIVER: pkt 5 is from the previous window (already delivered); re-ACK
+[   5.294s] SEND ACK 5
+[   5.327s] RECEIVER: pkt 1 inside window [rcv_base=1..+3] in order; individual ACK 1
+[   5.327s] SEND ACK 1
+[   5.327s] DELIVER to application: msg #25
+[   5.327s] RECEIVER: rcv_base=2
+[   5.331s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[   5.331s] SEND ACK 2
+[   5.331s] DELIVER to application: msg #26
+[   5.331s] RECEIVER: rcv_base=3
+[   5.339s] RECEIVER: pkt 4 inside window [rcv_base=3..+3] out of order -> BUFFER; individual ACK 4
+[   5.339s] SEND ACK 4
+[   5.339s] RECEIVER: rcv_base=3
+[   5.544s] SENDER: duplicate/stale ACK 5; ignored
+[   5.577s] SENDER: individual ACK 1 -> pkt 25 marked acknowledged
+[   5.577s] SEND pkt 29 (seq=5)
+[   5.577s] sender window=[26..29] base=26 nextseqnum=30
+[   5.581s] SENDER: individual ACK 2 -> pkt 26 marked acknowledged
+[   5.581s] SEND pkt 30 (seq=6)
+[   5.581s] sender window=[27..30] base=27 nextseqnum=31
+[   5.589s] SENDER: individual ACK 4 -> pkt 28 marked acknowledged
+[   5.589s] sender window=[27..30] base=27 nextseqnum=31
+[   5.831s] RECEIVER: pkt 5 inside window [rcv_base=3..+3] out of order -> BUFFER; individual ACK 5
+[   5.831s] SEND ACK 5
+[   5.831s] RECEIVER: rcv_base=3
+[   5.835s] RECEIVER: pkt 6 inside window [rcv_base=3..+3] out of order -> BUFFER; individual ACK 6
+[   5.835s] SEND ACK 6
+[   5.835s] CHANNEL LOSS: ACK 6
+[   5.835s] RECEIVER: rcv_base=3
+[   5.883s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[   5.883s] SEND ACK 3
+[   5.883s] DELIVER to application: msg #27
+[   5.883s] DELIVER to application: msg #28
+[   5.883s] DELIVER to application: msg #29
+[   5.883s] DELIVER to application: msg #30
+[   5.883s] RECEIVER: rcv_base=7
+[   6.073s] TIMEOUT: pkt 27; Selective Repeat resends ONLY pkt 27
+[   6.073s] RETRANSMIT pkt 27 (seq=3)
+[   6.081s] SENDER: individual ACK 5 -> pkt 29 marked acknowledged
+[   6.081s] sender window=[27..30] base=27 nextseqnum=31
+[   6.133s] SENDER: individual ACK 3 -> pkt 27 marked acknowledged
+[   6.133s] SEND pkt 31 (seq=7)
+[   6.133s] SEND pkt 32 (seq=0)
+[   6.133s] SEND pkt 33 (seq=1)
+[   6.133s] CHANNEL CORRUPTION: DATA 1 (bit flipped in transit)
+[   6.133s] CHANNEL DELAY: DATA 1 +0.496s
+[   6.133s] sender window=[30..33] base=30 nextseqnum=34
+[   6.327s] RECEIVER: pkt 3 is from the previous window (already delivered); re-ACK
+[   6.327s] SEND ACK 3
+[   6.387s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[   6.387s] SEND ACK 7
+[   6.387s] DELIVER to application: msg #31
+[   6.387s] RECEIVER: rcv_base=0
+[   6.391s] RECEIVER: pkt 0 inside window [rcv_base=0..+3] in order; individual ACK 0
+[   6.391s] SEND ACK 0
+[   6.391s] DELIVER to application: msg #32
+[   6.391s] RECEIVER: rcv_base=1
+[   6.577s] SENDER: duplicate/stale ACK 3; ignored
+[   6.581s] TIMEOUT: pkt 30; Selective Repeat resends ONLY pkt 30
+[   6.581s] RETRANSMIT pkt 30 (seq=6)
+[   6.637s] SENDER: individual ACK 7 -> pkt 31 marked acknowledged
+[   6.637s] sender window=[30..33] base=30 nextseqnum=34
+[   6.641s] SENDER: individual ACK 0 -> pkt 32 marked acknowledged
+[   6.641s] sender window=[30..33] base=30 nextseqnum=34
+[   6.835s] RECEIVER: pkt 6 is from the previous window (already delivered); re-ACK
+[   6.835s] SEND ACK 6
+[   6.891s] RECEIVER: pkt (seq=1) FAILED checksum; discarded
+[   7.085s] SENDER: individual ACK 6 -> pkt 30 marked acknowledged
+[   7.085s] SEND pkt 34 (seq=2)
+[   7.085s] SEND pkt 35 (seq=3)
+[   7.085s] SEND pkt 36 (seq=4)
+[   7.085s] sender window=[33..36] base=33 nextseqnum=37
+[   7.133s] TIMEOUT: pkt 33; Selective Repeat resends ONLY pkt 33
+[   7.133s] RETRANSMIT pkt 33 (seq=1)
+[   7.339s] RECEIVER: pkt 2 inside window [rcv_base=1..+3] out of order -> BUFFER; individual ACK 2
+[   7.339s] SEND ACK 2
+[   7.339s] CHANNEL LOSS: ACK 2
+[   7.339s] RECEIVER: rcv_base=1
+[   7.343s] RECEIVER: pkt 3 inside window [rcv_base=1..+3] out of order -> BUFFER; individual ACK 3
+[   7.343s] SEND ACK 3
+[   7.343s] RECEIVER: rcv_base=1
+[   7.347s] RECEIVER: pkt 4 inside window [rcv_base=1..+3] out of order -> BUFFER; individual ACK 4
+[   7.347s] SEND ACK 4
+[   7.347s] RECEIVER: rcv_base=1
+[   7.387s] RECEIVER: pkt 1 inside window [rcv_base=1..+3] in order; individual ACK 1
+[   7.387s] SEND ACK 1
+[   7.387s] DELIVER to application: msg #33
+[   7.387s] DELIVER to application: msg #34
+[   7.387s] DELIVER to application: msg #35
+[   7.387s] DELIVER to application: msg #36
+[   7.387s] RECEIVER: rcv_base=5
+[   7.593s] SENDER: individual ACK 3 -> pkt 35 marked acknowledged
+[   7.593s] sender window=[33..36] base=33 nextseqnum=37
+[   7.597s] SENDER: individual ACK 4 -> pkt 36 marked acknowledged
+[   7.597s] sender window=[33..36] base=33 nextseqnum=37
+[   7.637s] SENDER: individual ACK 1 -> pkt 33 marked acknowledged
+[   7.637s] SEND pkt 37 (seq=5)
+[   7.637s] sender window=[34..37] base=34 nextseqnum=38
+[   7.891s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[   7.891s] SEND ACK 5
+[   7.891s] CHANNEL DELAY: ACK 5 +0.559s
+[   7.891s] DELIVER to application: msg #37
+[   7.891s] RECEIVER: rcv_base=6
+[   8.085s] TIMEOUT: pkt 34; Selective Repeat resends ONLY pkt 34
+[   8.085s] RETRANSMIT pkt 34 (seq=2)
+[   8.339s] RECEIVER: pkt 2 is from the previous window (already delivered); re-ACK
+[   8.339s] SEND ACK 2
+[   8.589s] SENDER: individual ACK 2 -> pkt 34 marked acknowledged
+[   8.589s] SEND pkt 38 (seq=6)
+[   8.589s] SEND pkt 39 (seq=7)
+[   8.589s] CHANNEL LOSS: DATA 7
+[   8.589s] SEND pkt 40 (seq=0)
+[   8.589s] sender window=[37..40] base=37 nextseqnum=41
+[   8.637s] TIMEOUT: pkt 37; Selective Repeat resends ONLY pkt 37
+[   8.637s] RETRANSMIT pkt 37 (seq=5)
+[   8.700s] SENDER: individual ACK 5 -> pkt 37 marked acknowledged
+[   8.700s] SEND pkt 41 (seq=1)
+[   8.700s] sender window=[38..41] base=38 nextseqnum=42
+[   8.843s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[   8.843s] SEND ACK 6
+[   8.843s] CHANNEL DELAY: ACK 6 +0.292s
+[   8.843s] DELIVER to application: msg #38
+[   8.843s] RECEIVER: rcv_base=7
+[   8.851s] RECEIVER: pkt 0 inside window [rcv_base=7..+3] out of order -> BUFFER; individual ACK 0
+[   8.851s] SEND ACK 0
+[   8.851s] RECEIVER: rcv_base=7
+[   8.891s] RECEIVER: pkt 5 is from the previous window (already delivered); re-ACK
+[   8.891s] SEND ACK 5
+[   8.954s] RECEIVER: pkt 1 inside window [rcv_base=7..+3] out of order -> BUFFER; individual ACK 1
+[   8.954s] SEND ACK 1
+[   8.954s] RECEIVER: rcv_base=7
+[   9.101s] SENDER: individual ACK 0 -> pkt 40 marked acknowledged
+[   9.101s] sender window=[38..41] base=38 nextseqnum=42
+[   9.141s] SENDER: duplicate/stale ACK 5; ignored
+[   9.204s] SENDER: individual ACK 1 -> pkt 41 marked acknowledged
+[   9.204s] sender window=[38..41] base=38 nextseqnum=42
+[   9.385s] SENDER: individual ACK 6 -> pkt 38 marked acknowledged
+[   9.385s] SEND pkt 42 (seq=2)
+[   9.385s] sender window=[39..42] base=39 nextseqnum=43
+[   9.589s] TIMEOUT: pkt 39; Selective Repeat resends ONLY pkt 39
+[   9.589s] RETRANSMIT pkt 39 (seq=7)
+[   9.589s] CHANNEL CORRUPTION: DATA 7 (bit flipped in transit)
+[   9.639s] RECEIVER: pkt 2 inside window [rcv_base=7..+3] out of order -> BUFFER; individual ACK 2
+[   9.639s] SEND ACK 2
+[   9.639s] RECEIVER: rcv_base=7
+[   9.843s] RECEIVER: pkt (seq=7) FAILED checksum; discarded
+[   9.889s] SENDER: individual ACK 2 -> pkt 42 marked acknowledged
+[   9.889s] sender window=[39..42] base=39 nextseqnum=43
+[  10.589s] TIMEOUT: pkt 39; Selective Repeat resends ONLY pkt 39
+[  10.589s] RETRANSMIT pkt 39 (seq=7)
+[  10.843s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  10.843s] SEND ACK 7
+[  10.843s] DELIVER to application: msg #39
+[  10.843s] DELIVER to application: msg #40
+[  10.843s] DELIVER to application: msg #41
+[  10.843s] DELIVER to application: msg #42
+[  10.843s] RECEIVER: rcv_base=3
+[  11.093s] SENDER: individual ACK 7 -> pkt 39 marked acknowledged
+[  11.093s] SEND pkt 43 (seq=3)
+[  11.093s] SEND pkt 44 (seq=4)
+[  11.093s] SEND pkt 45 (seq=5)
+[  11.093s] SEND pkt 46 (seq=6)
+[  11.093s] CHANNEL LOSS: DATA 6
+[  11.093s] sender window=[43..46] base=43 nextseqnum=47
+[  11.347s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  11.347s] SEND ACK 3
+[  11.347s] DELIVER to application: msg #43
+[  11.347s] RECEIVER: rcv_base=4
+[  11.351s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[  11.351s] SEND ACK 4
+[  11.351s] DELIVER to application: msg #44
+[  11.351s] RECEIVER: rcv_base=5
+[  11.355s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  11.355s] SEND ACK 5
+[  11.355s] DELIVER to application: msg #45
+[  11.355s] RECEIVER: rcv_base=6
+[  11.597s] SENDER: individual ACK 3 -> pkt 43 marked acknowledged
+[  11.597s] SEND pkt 47 (seq=7)
+[  11.597s] sender window=[44..47] base=44 nextseqnum=48
+[  11.601s] SENDER: individual ACK 4 -> pkt 44 marked acknowledged
+[  11.601s] SEND pkt 48 (seq=0)
+[  11.601s] sender window=[45..48] base=45 nextseqnum=49
+[  11.605s] SENDER: individual ACK 5 -> pkt 45 marked acknowledged
+[  11.605s] SEND pkt 49 (seq=1)
+[  11.605s] sender window=[46..49] base=46 nextseqnum=50
+[  11.851s] RECEIVER: pkt 7 inside window [rcv_base=6..+3] out of order -> BUFFER; individual ACK 7
+[  11.851s] SEND ACK 7
+[  11.851s] RECEIVER: rcv_base=6
+[  11.855s] RECEIVER: pkt 0 inside window [rcv_base=6..+3] out of order -> BUFFER; individual ACK 0
+[  11.855s] SEND ACK 0
+[  11.855s] RECEIVER: rcv_base=6
+[  11.859s] RECEIVER: pkt 1 inside window [rcv_base=6..+3] out of order -> BUFFER; individual ACK 1
+[  11.859s] SEND ACK 1
+[  11.859s] RECEIVER: rcv_base=6
+[  12.093s] TIMEOUT: pkt 46; Selective Repeat resends ONLY pkt 46
+[  12.093s] RETRANSMIT pkt 46 (seq=6)
+[  12.101s] SENDER: individual ACK 7 -> pkt 47 marked acknowledged
+[  12.101s] sender window=[46..49] base=46 nextseqnum=50
+[  12.105s] SENDER: individual ACK 0 -> pkt 48 marked acknowledged
+[  12.105s] sender window=[46..49] base=46 nextseqnum=50
+[  12.109s] SENDER: individual ACK 1 -> pkt 49 marked acknowledged
+[  12.109s] sender window=[46..49] base=46 nextseqnum=50
+[  12.347s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  12.347s] SEND ACK 6
+[  12.347s] DELIVER to application: msg #46
+[  12.347s] DELIVER to application: msg #47
+[  12.347s] DELIVER to application: msg #48
+[  12.347s] DELIVER to application: msg #49
+[  12.347s] RECEIVER: rcv_base=2
+[  12.597s] SENDER: individual ACK 6 -> pkt 46 marked acknowledged
+[  12.597s] SEND pkt 50 (seq=2)
+[  12.597s] SEND pkt 51 (seq=3)
+[  12.597s] SEND pkt 52 (seq=4)
+[  12.597s] SEND pkt 53 (seq=5)
+[  12.597s] CHANNEL DELAY: DATA 5 +0.189s
+[  12.597s] sender window=[50..53] base=50 nextseqnum=54
+[  12.851s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[  12.851s] SEND ACK 2
+[  12.851s] CHANNEL DELAY: ACK 2 +0.233s
+[  12.851s] DELIVER to application: msg #50
+[  12.851s] RECEIVER: rcv_base=3
+[  12.855s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  12.855s] SEND ACK 3
+[  12.855s] DELIVER to application: msg #51
+[  12.855s] RECEIVER: rcv_base=4
+[  12.859s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[  12.859s] SEND ACK 4
+[  12.859s] DELIVER to application: msg #52
+[  12.859s] RECEIVER: rcv_base=5
+[  13.053s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  13.053s] SEND ACK 5
+[  13.053s] DELIVER to application: msg #53
+[  13.053s] RECEIVER: rcv_base=6
+[  13.105s] SENDER: individual ACK 3 -> pkt 51 marked acknowledged
+[  13.105s] sender window=[50..53] base=50 nextseqnum=54
+[  13.109s] SENDER: individual ACK 4 -> pkt 52 marked acknowledged
+[  13.109s] sender window=[50..53] base=50 nextseqnum=54
+[  13.303s] SENDER: individual ACK 5 -> pkt 53 marked acknowledged
+[  13.303s] sender window=[50..53] base=50 nextseqnum=54
+[  13.334s] SENDER: individual ACK 2 -> pkt 50 marked acknowledged
+[  13.334s] SEND pkt 54 (seq=6)
+[  13.334s] SEND pkt 55 (seq=7)
+[  13.334s] CHANNEL DELAY: DATA 7 +0.209s
+[  13.334s] SEND pkt 56 (seq=0)
+[  13.334s] SEND pkt 57 (seq=1)
+[  13.334s] sender window=[54..57] base=54 nextseqnum=58
+[  13.588s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  13.588s] SEND ACK 6
+[  13.588s] CHANNEL LOSS: ACK 6
+[  13.588s] DELIVER to application: msg #54
+[  13.588s] RECEIVER: rcv_base=7
+[  13.596s] RECEIVER: pkt 0 inside window [rcv_base=7..+3] out of order -> BUFFER; individual ACK 0
+[  13.596s] SEND ACK 0
+[  13.596s] RECEIVER: rcv_base=7
+[  13.600s] RECEIVER: pkt 1 inside window [rcv_base=7..+3] out of order -> BUFFER; individual ACK 1
+[  13.600s] SEND ACK 1
+[  13.600s] RECEIVER: rcv_base=7
+[  13.801s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  13.801s] SEND ACK 7
+[  13.801s] DELIVER to application: msg #55
+[  13.801s] DELIVER to application: msg #56
+[  13.801s] DELIVER to application: msg #57
+[  13.801s] RECEIVER: rcv_base=2
+[  13.846s] SENDER: individual ACK 0 -> pkt 56 marked acknowledged
+[  13.846s] sender window=[54..57] base=54 nextseqnum=58
+[  13.850s] SENDER: individual ACK 1 -> pkt 57 marked acknowledged
+[  13.850s] sender window=[54..57] base=54 nextseqnum=58
+[  14.051s] SENDER: individual ACK 7 -> pkt 55 marked acknowledged
+[  14.051s] sender window=[54..57] base=54 nextseqnum=58
+[  14.334s] TIMEOUT: pkt 54; Selective Repeat resends ONLY pkt 54
+[  14.334s] RETRANSMIT pkt 54 (seq=6)
+[  14.588s] RECEIVER: pkt 6 is from the previous window (already delivered); re-ACK
+[  14.588s] SEND ACK 6
+[  14.838s] SENDER: individual ACK 6 -> pkt 54 marked acknowledged
+[  14.838s] SEND pkt 58 (seq=2)
+[  14.838s] SEND pkt 59 (seq=3)
+[  14.838s] SEND pkt 60 (seq=4)
+[  14.838s] SEND pkt 61 (seq=5)
+[  14.838s] sender window=[58..61] base=58 nextseqnum=62
+[  15.092s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[  15.092s] SEND ACK 2
+[  15.092s] DELIVER to application: msg #58
+[  15.092s] RECEIVER: rcv_base=3
+[  15.096s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  15.096s] SEND ACK 3
+[  15.096s] DELIVER to application: msg #59
+[  15.096s] RECEIVER: rcv_base=4
+[  15.100s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[  15.100s] SEND ACK 4
+[  15.100s] DELIVER to application: msg #60
+[  15.100s] RECEIVER: rcv_base=5
+[  15.104s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  15.104s] SEND ACK 5
+[  15.104s] DELIVER to application: msg #61
+[  15.104s] RECEIVER: rcv_base=6
+[  15.342s] SENDER: individual ACK 2 -> pkt 58 marked acknowledged
+[  15.342s] SEND pkt 62 (seq=6)
+[  15.342s] sender window=[59..62] base=59 nextseqnum=63
+[  15.346s] SENDER: individual ACK 3 -> pkt 59 marked acknowledged
+[  15.346s] SEND pkt 63 (seq=7)
+[  15.346s] sender window=[60..63] base=60 nextseqnum=64
+[  15.350s] SENDER: individual ACK 4 -> pkt 60 marked acknowledged
+[  15.350s] SEND pkt 64 (seq=0)
+[  15.350s] sender window=[61..64] base=61 nextseqnum=65
+[  15.354s] SENDER: individual ACK 5 -> pkt 61 marked acknowledged
+[  15.354s] SEND pkt 65 (seq=1)
+[  15.354s] sender window=[62..65] base=62 nextseqnum=66
+[  15.596s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  15.596s] SEND ACK 6
+[  15.596s] DELIVER to application: msg #62
+[  15.596s] RECEIVER: rcv_base=7
+[  15.600s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  15.600s] SEND ACK 7
+[  15.600s] CHANNEL DELAY: ACK 7 +0.570s
+[  15.600s] DELIVER to application: msg #63
+[  15.600s] RECEIVER: rcv_base=0
+[  15.604s] RECEIVER: pkt 0 inside window [rcv_base=0..+3] in order; individual ACK 0
+[  15.604s] SEND ACK 0
+[  15.604s] DELIVER to application: msg #64
+[  15.604s] RECEIVER: rcv_base=1
+[  15.608s] RECEIVER: pkt 1 inside window [rcv_base=1..+3] in order; individual ACK 1
+[  15.608s] SEND ACK 1
+[  15.608s] DELIVER to application: msg #65
+[  15.608s] RECEIVER: rcv_base=2
+[  15.846s] SENDER: individual ACK 6 -> pkt 62 marked acknowledged
+[  15.846s] SEND pkt 66 (seq=2)
+[  15.846s] sender window=[63..66] base=63 nextseqnum=67
+[  15.854s] SENDER: individual ACK 0 -> pkt 64 marked acknowledged
+[  15.854s] sender window=[63..66] base=63 nextseqnum=67
+[  15.858s] SENDER: individual ACK 1 -> pkt 65 marked acknowledged
+[  15.858s] sender window=[63..66] base=63 nextseqnum=67
+[  16.100s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[  16.100s] SEND ACK 2
+[  16.100s] DELIVER to application: msg #66
+[  16.100s] RECEIVER: rcv_base=3
+[  16.346s] TIMEOUT: pkt 63; Selective Repeat resends ONLY pkt 63
+[  16.346s] RETRANSMIT pkt 63 (seq=7)
+[  16.350s] SENDER: individual ACK 2 -> pkt 66 marked acknowledged
+[  16.350s] sender window=[63..66] base=63 nextseqnum=67
+[  16.420s] SENDER: individual ACK 7 -> pkt 63 marked acknowledged
+[  16.420s] SEND pkt 67 (seq=3)
+[  16.420s] SEND pkt 68 (seq=4)
+[  16.420s] SEND pkt 69 (seq=5)
+[  16.420s] SEND pkt 70 (seq=6)
+[  16.420s] sender window=[67..70] base=67 nextseqnum=71
+[  16.600s] RECEIVER: pkt 7 is from the previous window (already delivered); re-ACK
+[  16.600s] SEND ACK 7
+[  16.674s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  16.674s] SEND ACK 3
+[  16.674s] DELIVER to application: msg #67
+[  16.674s] RECEIVER: rcv_base=4
+[  16.678s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[  16.678s] SEND ACK 4
+[  16.678s] DELIVER to application: msg #68
+[  16.678s] RECEIVER: rcv_base=5
+[  16.682s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  16.682s] SEND ACK 5
+[  16.682s] DELIVER to application: msg #69
+[  16.682s] RECEIVER: rcv_base=6
+[  16.686s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  16.686s] SEND ACK 6
+[  16.686s] DELIVER to application: msg #70
+[  16.686s] RECEIVER: rcv_base=7
+[  16.850s] SENDER: duplicate/stale ACK 7; ignored
+[  16.924s] SENDER: individual ACK 3 -> pkt 67 marked acknowledged
+[  16.924s] SEND pkt 71 (seq=7)
+[  16.924s] sender window=[68..71] base=68 nextseqnum=72
+[  16.928s] SENDER: individual ACK 4 -> pkt 68 marked acknowledged
+[  16.928s] SEND pkt 72 (seq=0)
+[  16.928s] sender window=[69..72] base=69 nextseqnum=73
+[  16.932s] SENDER: individual ACK 5 -> pkt 69 marked acknowledged
+[  16.932s] SEND pkt 73 (seq=1)
+[  16.932s] sender window=[70..73] base=70 nextseqnum=74
+[  16.936s] SENDER: individual ACK 6 -> pkt 70 marked acknowledged
+[  16.936s] SEND pkt 74 (seq=2)
+[  16.936s] sender window=[71..74] base=71 nextseqnum=75
+[  17.178s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  17.178s] SEND ACK 7
+[  17.178s] DELIVER to application: msg #71
+[  17.178s] RECEIVER: rcv_base=0
+[  17.182s] RECEIVER: pkt 0 inside window [rcv_base=0..+3] in order; individual ACK 0
+[  17.182s] SEND ACK 0
+[  17.182s] DELIVER to application: msg #72
+[  17.182s] RECEIVER: rcv_base=1
+[  17.186s] RECEIVER: pkt 1 inside window [rcv_base=1..+3] in order; individual ACK 1
+[  17.186s] SEND ACK 1
+[  17.186s] DELIVER to application: msg #73
+[  17.186s] RECEIVER: rcv_base=2
+[  17.190s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[  17.190s] SEND ACK 2
+[  17.190s] DELIVER to application: msg #74
+[  17.190s] RECEIVER: rcv_base=3
+[  17.428s] SENDER: individual ACK 7 -> pkt 71 marked acknowledged
+[  17.428s] SEND pkt 75 (seq=3)
+[  17.428s] sender window=[72..75] base=72 nextseqnum=76
+[  17.432s] SENDER: individual ACK 0 -> pkt 72 marked acknowledged
+[  17.432s] SEND pkt 76 (seq=4)
+[  17.432s] sender window=[73..76] base=73 nextseqnum=77
+[  17.436s] SENDER: individual ACK 1 -> pkt 73 marked acknowledged
+[  17.436s] SEND pkt 77 (seq=5)
+[  17.436s] sender window=[74..77] base=74 nextseqnum=78
+[  17.440s] SENDER: individual ACK 2 -> pkt 74 marked acknowledged
+[  17.440s] SEND pkt 78 (seq=6)
+[  17.440s] sender window=[75..78] base=75 nextseqnum=79
+[  17.682s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  17.682s] SEND ACK 3
+[  17.682s] DELIVER to application: msg #75
+[  17.682s] RECEIVER: rcv_base=4
+[  17.686s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[  17.686s] SEND ACK 4
+[  17.686s] CHANNEL CORRUPTION: ACK 4 (bit flipped in transit)
+[  17.686s] DELIVER to application: msg #76
+[  17.686s] RECEIVER: rcv_base=5
+[  17.690s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  17.690s] SEND ACK 5
+[  17.690s] DELIVER to application: msg #77
+[  17.690s] RECEIVER: rcv_base=6
+[  17.694s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  17.694s] SEND ACK 6
+[  17.694s] DELIVER to application: msg #78
+[  17.694s] RECEIVER: rcv_base=7
+[  17.932s] SENDER: individual ACK 3 -> pkt 75 marked acknowledged
+[  17.932s] SEND pkt 79 (seq=7)
+[  17.932s] sender window=[76..79] base=76 nextseqnum=80
+[  17.936s] SENDER: ACK (seq=0) FAILED checksum; ignored
+[  17.940s] SENDER: individual ACK 5 -> pkt 77 marked acknowledged
+[  17.940s] sender window=[76..79] base=76 nextseqnum=80
+[  17.944s] SENDER: individual ACK 6 -> pkt 78 marked acknowledged
+[  17.944s] sender window=[76..79] base=76 nextseqnum=80
+[  18.186s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  18.186s] SEND ACK 7
+[  18.186s] DELIVER to application: msg #79
+[  18.186s] RECEIVER: rcv_base=0
+[  18.432s] TIMEOUT: pkt 76; Selective Repeat resends ONLY pkt 76
+[  18.432s] RETRANSMIT pkt 76 (seq=4)
+[  18.436s] SENDER: individual ACK 7 -> pkt 79 marked acknowledged
+[  18.436s] sender window=[76..79] base=76 nextseqnum=80
+[  18.686s] RECEIVER: pkt 4 is from the previous window (already delivered); re-ACK
+[  18.686s] SEND ACK 4
+[  18.936s] SENDER: individual ACK 4 -> pkt 76 marked acknowledged
+[  18.936s] SEND pkt 80 (seq=0)
+[  18.936s] SEND pkt 81 (seq=1)
+[  18.936s] SEND pkt 82 (seq=2)
+[  18.936s] CHANNEL DELAY: DATA 2 +0.410s
+[  18.936s] SEND pkt 83 (seq=3)
+[  18.936s] CHANNEL CORRUPTION: DATA 3 (bit flipped in transit)
+[  18.936s] sender window=[80..83] base=80 nextseqnum=84
+[  19.190s] RECEIVER: pkt 0 inside window [rcv_base=0..+3] in order; individual ACK 0
+[  19.190s] SEND ACK 0
+[  19.190s] DELIVER to application: msg #80
+[  19.190s] RECEIVER: rcv_base=1
+[  19.194s] RECEIVER: pkt 1 inside window [rcv_base=1..+3] in order; individual ACK 1
+[  19.194s] SEND ACK 1
+[  19.194s] DELIVER to application: msg #81
+[  19.194s] RECEIVER: rcv_base=2
+[  19.202s] RECEIVER: pkt (seq=3) FAILED checksum; discarded
+[  19.440s] SENDER: individual ACK 0 -> pkt 80 marked acknowledged
+[  19.440s] SEND pkt 84 (seq=4)
+[  19.440s] sender window=[81..84] base=81 nextseqnum=85
+[  19.444s] SENDER: individual ACK 1 -> pkt 81 marked acknowledged
+[  19.444s] SEND pkt 85 (seq=5)
+[  19.444s] sender window=[82..85] base=82 nextseqnum=86
+[  19.608s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[  19.608s] SEND ACK 2
+[  19.608s] DELIVER to application: msg #82
+[  19.608s] RECEIVER: rcv_base=3
+[  19.694s] RECEIVER: pkt 4 inside window [rcv_base=3..+3] out of order -> BUFFER; individual ACK 4
+[  19.694s] SEND ACK 4
+[  19.694s] RECEIVER: rcv_base=3
+[  19.698s] RECEIVER: pkt 5 inside window [rcv_base=3..+3] out of order -> BUFFER; individual ACK 5
+[  19.698s] SEND ACK 5
+[  19.698s] CHANNEL DELAY: ACK 5 +0.463s
+[  19.698s] RECEIVER: rcv_base=3
+[  19.858s] SENDER: individual ACK 2 -> pkt 82 marked acknowledged
+[  19.858s] SEND pkt 86 (seq=6)
+[  19.858s] CHANNEL LOSS: DATA 6
+[  19.858s] sender window=[83..86] base=83 nextseqnum=87
+[  19.936s] TIMEOUT: pkt 83; Selective Repeat resends ONLY pkt 83
+[  19.936s] RETRANSMIT pkt 83 (seq=3)
+[  19.944s] SENDER: individual ACK 4 -> pkt 84 marked acknowledged
+[  19.944s] sender window=[83..86] base=83 nextseqnum=87
+[  20.190s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  20.190s] SEND ACK 3
+[  20.190s] CHANNEL DELAY: ACK 3 +0.352s
+[  20.190s] DELIVER to application: msg #83
+[  20.190s] DELIVER to application: msg #84
+[  20.190s] DELIVER to application: msg #85
+[  20.190s] RECEIVER: rcv_base=6
+[  20.411s] SENDER: individual ACK 5 -> pkt 85 marked acknowledged
+[  20.411s] sender window=[83..86] base=83 nextseqnum=87
+[  20.792s] SENDER: individual ACK 3 -> pkt 83 marked acknowledged
+[  20.792s] SEND pkt 87 (seq=7)
+[  20.792s] SEND pkt 88 (seq=0)
+[  20.792s] SEND pkt 89 (seq=1)
+[  20.792s] CHANNEL CORRUPTION: DATA 1 (bit flipped in transit)
+[  20.792s] sender window=[86..89] base=86 nextseqnum=90
+[  20.858s] TIMEOUT: pkt 86; Selective Repeat resends ONLY pkt 86
+[  20.858s] RETRANSMIT pkt 86 (seq=6)
+[  21.046s] RECEIVER: pkt 7 inside window [rcv_base=6..+3] out of order -> BUFFER; individual ACK 7
+[  21.046s] SEND ACK 7
+[  21.046s] RECEIVER: rcv_base=6
+[  21.050s] RECEIVER: pkt 0 inside window [rcv_base=6..+3] out of order -> BUFFER; individual ACK 0
+[  21.050s] SEND ACK 0
+[  21.050s] RECEIVER: rcv_base=6
+[  21.054s] RECEIVER: pkt (seq=1) FAILED checksum; discarded
+[  21.112s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  21.112s] SEND ACK 6
+[  21.112s] DELIVER to application: msg #86
+[  21.112s] DELIVER to application: msg #87
+[  21.112s] DELIVER to application: msg #88
+[  21.112s] RECEIVER: rcv_base=1
+[  21.296s] SENDER: individual ACK 7 -> pkt 87 marked acknowledged
+[  21.296s] sender window=[86..89] base=86 nextseqnum=90
+[  21.300s] SENDER: individual ACK 0 -> pkt 88 marked acknowledged
+[  21.300s] sender window=[86..89] base=86 nextseqnum=90
+[  21.362s] SENDER: individual ACK 6 -> pkt 86 marked acknowledged
+[  21.362s] SEND pkt 90 (seq=2)
+[  21.362s] SEND pkt 91 (seq=3)
+[  21.362s] SEND pkt 92 (seq=4)
+[  21.362s] sender window=[89..92] base=89 nextseqnum=93
+[  21.616s] RECEIVER: pkt 2 inside window [rcv_base=1..+3] out of order -> BUFFER; individual ACK 2
+[  21.616s] SEND ACK 2
+[  21.616s] CHANNEL DELAY: ACK 2 +0.595s
+[  21.616s] RECEIVER: rcv_base=1
+[  21.620s] RECEIVER: pkt 3 inside window [rcv_base=1..+3] out of order -> BUFFER; individual ACK 3
+[  21.620s] SEND ACK 3
+[  21.620s] RECEIVER: rcv_base=1
+[  21.624s] RECEIVER: pkt 4 inside window [rcv_base=1..+3] out of order -> BUFFER; individual ACK 4
+[  21.624s] SEND ACK 4
+[  21.624s] CHANNEL DELAY: ACK 4 +0.488s
+[  21.624s] RECEIVER: rcv_base=1
+[  21.792s] TIMEOUT: pkt 89; Selective Repeat resends ONLY pkt 89
+[  21.792s] RETRANSMIT pkt 89 (seq=1)
+[  21.870s] SENDER: individual ACK 3 -> pkt 91 marked acknowledged
+[  21.870s] sender window=[89..92] base=89 nextseqnum=93
+[  22.046s] RECEIVER: pkt 1 inside window [rcv_base=1..+3] in order; individual ACK 1
+[  22.046s] SEND ACK 1
+[  22.046s] DELIVER to application: msg #89
+[  22.046s] DELIVER to application: msg #90
+[  22.046s] DELIVER to application: msg #91
+[  22.046s] DELIVER to application: msg #92
+[  22.046s] RECEIVER: rcv_base=5
+[  22.296s] SENDER: individual ACK 1 -> pkt 89 marked acknowledged
+[  22.296s] SEND pkt 93 (seq=5)
+[  22.296s] sender window=[90..93] base=90 nextseqnum=94
+[  22.362s] SENDER: individual ACK 4 -> pkt 92 marked acknowledged
+[  22.362s] sender window=[90..93] base=90 nextseqnum=94
+[  22.362s] TIMEOUT: pkt 90; Selective Repeat resends ONLY pkt 90
+[  22.362s] RETRANSMIT pkt 90 (seq=2)
+[  22.462s] SENDER: individual ACK 2 -> pkt 90 marked acknowledged
+[  22.462s] SEND pkt 94 (seq=6)
+[  22.462s] CHANNEL CORRUPTION: DATA 6 (bit flipped in transit)
+[  22.462s] SEND pkt 95 (seq=7)
+[  22.462s] CHANNEL LOSS: DATA 7
+[  22.462s] SEND pkt 96 (seq=0)
+[  22.462s] sender window=[93..96] base=93 nextseqnum=97
+[  22.550s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  22.550s] SEND ACK 5
+[  22.550s] DELIVER to application: msg #93
+[  22.550s] RECEIVER: rcv_base=6
+[  22.616s] RECEIVER: pkt 2 is from the previous window (already delivered); re-ACK
+[  22.616s] SEND ACK 2
+[  22.716s] RECEIVER: pkt (seq=6) FAILED checksum; discarded
+[  22.724s] RECEIVER: pkt 0 inside window [rcv_base=6..+3] out of order -> BUFFER; individual ACK 0
+[  22.724s] SEND ACK 0
+[  22.724s] RECEIVER: rcv_base=6
+[  22.800s] SENDER: individual ACK 5 -> pkt 93 marked acknowledged
+[  22.800s] SEND pkt 97 (seq=1)
+[  22.800s] sender window=[94..97] base=94 nextseqnum=98
+[  22.866s] SENDER: duplicate/stale ACK 2; ignored
+[  22.974s] SENDER: individual ACK 0 -> pkt 96 marked acknowledged
+[  22.974s] sender window=[94..97] base=94 nextseqnum=98
+[  23.054s] RECEIVER: pkt 1 inside window [rcv_base=6..+3] out of order -> BUFFER; individual ACK 1
+[  23.054s] SEND ACK 1
+[  23.054s] RECEIVER: rcv_base=6
+[  23.304s] SENDER: individual ACK 1 -> pkt 97 marked acknowledged
+[  23.304s] sender window=[94..97] base=94 nextseqnum=98
+[  23.462s] TIMEOUT: pkt 94; Selective Repeat resends ONLY pkt 94
+[  23.462s] RETRANSMIT pkt 94 (seq=6)
+[  23.462s] TIMEOUT: pkt 95; Selective Repeat resends ONLY pkt 95
+[  23.462s] RETRANSMIT pkt 95 (seq=7)
+[  23.462s] CHANNEL LOSS: DATA 7
+[  23.716s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  23.716s] SEND ACK 6
+[  23.716s] DELIVER to application: msg #94
+[  23.716s] RECEIVER: rcv_base=7
+[  23.966s] SENDER: individual ACK 6 -> pkt 94 marked acknowledged
+[  23.966s] SEND pkt 98 (seq=2)
+[  23.966s] sender window=[95..98] base=95 nextseqnum=99
+[  24.220s] RECEIVER: pkt 2 inside window [rcv_base=7..+3] out of order -> BUFFER; individual ACK 2
+[  24.220s] SEND ACK 2
+[  24.220s] RECEIVER: rcv_base=7
+[  24.462s] TIMEOUT: pkt 95; Selective Repeat resends ONLY pkt 95
+[  24.462s] RETRANSMIT pkt 95 (seq=7)
+[  24.470s] SENDER: individual ACK 2 -> pkt 98 marked acknowledged
+[  24.470s] sender window=[95..98] base=95 nextseqnum=99
+[  24.716s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  24.716s] SEND ACK 7
+[  24.716s] DELIVER to application: msg #95
+[  24.716s] DELIVER to application: msg #96
+[  24.716s] DELIVER to application: msg #97
+[  24.716s] DELIVER to application: msg #98
+[  24.716s] RECEIVER: rcv_base=3
+[  24.966s] SENDER: individual ACK 7 -> pkt 95 marked acknowledged
+[  24.966s] SEND pkt 99 (seq=3)
+[  24.966s] SEND pkt 100 (seq=4)
+[  24.966s] CHANNEL LOSS: DATA 4
+[  24.966s] SEND pkt 101 (seq=5)
+[  24.966s] SEND pkt 102 (seq=6)
+[  24.966s] sender window=[99..102] base=99 nextseqnum=103
+[  25.220s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  25.220s] SEND ACK 3
+[  25.220s] DELIVER to application: msg #99
+[  25.220s] RECEIVER: rcv_base=4
+[  25.228s] RECEIVER: pkt 5 inside window [rcv_base=4..+3] out of order -> BUFFER; individual ACK 5
+[  25.228s] SEND ACK 5
+[  25.228s] RECEIVER: rcv_base=4
+[  25.232s] RECEIVER: pkt 6 inside window [rcv_base=4..+3] out of order -> BUFFER; individual ACK 6
+[  25.232s] SEND ACK 6
+[  25.232s] RECEIVER: rcv_base=4
+[  25.470s] SENDER: individual ACK 3 -> pkt 99 marked acknowledged
+[  25.470s] SEND pkt 103 (seq=7)
+[  25.470s] sender window=[100..103] base=100 nextseqnum=104
+[  25.478s] SENDER: individual ACK 5 -> pkt 101 marked acknowledged
+[  25.478s] sender window=[100..103] base=100 nextseqnum=104
+[  25.482s] SENDER: individual ACK 6 -> pkt 102 marked acknowledged
+[  25.482s] sender window=[100..103] base=100 nextseqnum=104
+[  25.724s] RECEIVER: pkt 7 inside window [rcv_base=4..+3] out of order -> BUFFER; individual ACK 7
+[  25.724s] SEND ACK 7
+[  25.724s] RECEIVER: rcv_base=4
+[  25.966s] TIMEOUT: pkt 100; Selective Repeat resends ONLY pkt 100
+[  25.966s] RETRANSMIT pkt 100 (seq=4)
+[  25.974s] SENDER: individual ACK 7 -> pkt 103 marked acknowledged
+[  25.974s] sender window=[100..103] base=100 nextseqnum=104
+[  26.220s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[  26.220s] SEND ACK 4
+[  26.220s] CHANNEL CORRUPTION: ACK 4 (bit flipped in transit)
+[  26.220s] DELIVER to application: msg #100
+[  26.220s] DELIVER to application: msg #101
+[  26.220s] DELIVER to application: msg #102
+[  26.220s] DELIVER to application: msg #103
+[  26.220s] RECEIVER: rcv_base=0
+[  26.470s] SENDER: ACK (seq=6) FAILED checksum; ignored
+[  26.966s] TIMEOUT: pkt 100; Selective Repeat resends ONLY pkt 100
+[  26.966s] RETRANSMIT pkt 100 (seq=4)
+[  27.220s] RECEIVER: pkt 4 is from the previous window (already delivered); re-ACK
+[  27.220s] SEND ACK 4
+[  27.470s] SENDER: individual ACK 4 -> pkt 100 marked acknowledged
+[  27.470s] SEND pkt 104 (seq=0)
+[  27.470s] SEND pkt 105 (seq=1)
+[  27.470s] SEND pkt 106 (seq=2)
+[  27.470s] SEND pkt 107 (seq=3)
+[  27.470s] CHANNEL DELAY: DATA 3 +0.154s
+[  27.470s] sender window=[104..107] base=104 nextseqnum=108
+[  27.724s] RECEIVER: pkt 0 inside window [rcv_base=0..+3] in order; individual ACK 0
+[  27.724s] SEND ACK 0
+[  27.724s] DELIVER to application: msg #104
+[  27.724s] RECEIVER: rcv_base=1
+[  27.728s] RECEIVER: pkt 1 inside window [rcv_base=1..+3] in order; individual ACK 1
+[  27.728s] SEND ACK 1
+[  27.728s] DELIVER to application: msg #105
+[  27.728s] RECEIVER: rcv_base=2
+[  27.732s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[  27.732s] SEND ACK 2
+[  27.732s] CHANNEL DELAY: ACK 2 +0.515s
+[  27.732s] DELIVER to application: msg #106
+[  27.732s] RECEIVER: rcv_base=3
+[  27.890s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  27.890s] SEND ACK 3
+[  27.890s] DELIVER to application: msg #107
+[  27.890s] RECEIVER: rcv_base=4
+[  27.974s] SENDER: individual ACK 0 -> pkt 104 marked acknowledged
+[  27.974s] SEND pkt 108 (seq=4)
+[  27.974s] sender window=[105..108] base=105 nextseqnum=109
+[  27.978s] SENDER: individual ACK 1 -> pkt 105 marked acknowledged
+[  27.978s] SEND pkt 109 (seq=5)
+[  27.978s] sender window=[106..109] base=106 nextseqnum=110
+[  28.140s] SENDER: individual ACK 3 -> pkt 107 marked acknowledged
+[  28.140s] sender window=[106..109] base=106 nextseqnum=110
+[  28.228s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[  28.228s] SEND ACK 4
+[  28.228s] CHANNEL LOSS: ACK 4
+[  28.228s] DELIVER to application: msg #108
+[  28.228s] RECEIVER: rcv_base=5
+[  28.232s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  28.232s] SEND ACK 5
+[  28.232s] DELIVER to application: msg #109
+[  28.232s] RECEIVER: rcv_base=6
+[  28.470s] TIMEOUT: pkt 106; Selective Repeat resends ONLY pkt 106
+[  28.470s] RETRANSMIT pkt 106 (seq=2)
+[  28.482s] SENDER: individual ACK 5 -> pkt 109 marked acknowledged
+[  28.482s] sender window=[106..109] base=106 nextseqnum=110
+[  28.497s] SENDER: individual ACK 2 -> pkt 106 marked acknowledged
+[  28.497s] SEND pkt 110 (seq=6)
+[  28.497s] SEND pkt 111 (seq=7)
+[  28.497s] sender window=[108..111] base=108 nextseqnum=112
+[  28.724s] RECEIVER: pkt 2 is from the previous window (already delivered); re-ACK
+[  28.724s] SEND ACK 2
+[  28.724s] CHANNEL CORRUPTION: ACK 2 (bit flipped in transit)
+[  28.751s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  28.751s] SEND ACK 6
+[  28.751s] DELIVER to application: msg #110
+[  28.751s] RECEIVER: rcv_base=7
+[  28.755s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  28.755s] SEND ACK 7
+[  28.755s] DELIVER to application: msg #111
+[  28.755s] RECEIVER: rcv_base=0
+[  28.974s] TIMEOUT: pkt 108; Selective Repeat resends ONLY pkt 108
+[  28.974s] RETRANSMIT pkt 108 (seq=4)
+[  28.974s] SENDER: ACK (seq=3) FAILED checksum; ignored
+[  29.001s] SENDER: individual ACK 6 -> pkt 110 marked acknowledged
+[  29.001s] sender window=[108..111] base=108 nextseqnum=112
+[  29.005s] SENDER: individual ACK 7 -> pkt 111 marked acknowledged
+[  29.005s] sender window=[108..111] base=108 nextseqnum=112
+[  29.228s] RECEIVER: pkt 4 is from the previous window (already delivered); re-ACK
+[  29.228s] SEND ACK 4
+[  29.478s] SENDER: individual ACK 4 -> pkt 108 marked acknowledged
+[  29.478s] SEND pkt 112 (seq=0)
+[  29.478s] SEND pkt 113 (seq=1)
+[  29.478s] SEND pkt 114 (seq=2)
+[  29.478s] SEND pkt 115 (seq=3)
+[  29.478s] sender window=[112..115] base=112 nextseqnum=116
+[  29.732s] RECEIVER: pkt 0 inside window [rcv_base=0..+3] in order; individual ACK 0
+[  29.732s] SEND ACK 0
+[  29.732s] DELIVER to application: msg #112
+[  29.732s] RECEIVER: rcv_base=1
+[  29.736s] RECEIVER: pkt 1 inside window [rcv_base=1..+3] in order; individual ACK 1
+[  29.736s] SEND ACK 1
+[  29.736s] DELIVER to application: msg #113
+[  29.736s] RECEIVER: rcv_base=2
+[  29.740s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[  29.740s] SEND ACK 2
+[  29.740s] CHANNEL DELAY: ACK 2 +0.409s
+[  29.740s] DELIVER to application: msg #114
+[  29.740s] RECEIVER: rcv_base=3
+[  29.744s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  29.744s] SEND ACK 3
+[  29.744s] DELIVER to application: msg #115
+[  29.744s] RECEIVER: rcv_base=4
+[  29.982s] SENDER: individual ACK 0 -> pkt 112 marked acknowledged
+[  29.982s] SEND pkt 116 (seq=4)
+[  29.982s] sender window=[113..116] base=113 nextseqnum=117
+[  29.986s] SENDER: individual ACK 1 -> pkt 113 marked acknowledged
+[  29.986s] SEND pkt 117 (seq=5)
+[  29.986s] sender window=[114..117] base=114 nextseqnum=118
+[  29.994s] SENDER: individual ACK 3 -> pkt 115 marked acknowledged
+[  29.994s] sender window=[114..117] base=114 nextseqnum=118
+[  30.236s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[  30.236s] SEND ACK 4
+[  30.236s] DELIVER to application: msg #116
+[  30.236s] RECEIVER: rcv_base=5
+[  30.240s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  30.240s] SEND ACK 5
+[  30.240s] DELIVER to application: msg #117
+[  30.240s] RECEIVER: rcv_base=6
+[  30.398s] SENDER: individual ACK 2 -> pkt 114 marked acknowledged
+[  30.398s] SEND pkt 118 (seq=6)
+[  30.398s] CHANNEL DELAY: DATA 6 +0.507s
+[  30.398s] SEND pkt 119 (seq=7)
+[  30.398s] sender window=[116..119] base=116 nextseqnum=120
+[  30.486s] SENDER: individual ACK 4 -> pkt 116 marked acknowledged
+[  30.486s] SEND pkt 120 (seq=0)
+[  30.486s] sender window=[117..120] base=117 nextseqnum=121
+[  30.490s] SENDER: individual ACK 5 -> pkt 117 marked acknowledged
+[  30.490s] SEND pkt 121 (seq=1)
+[  30.490s] sender window=[118..121] base=118 nextseqnum=122
+[  30.656s] RECEIVER: pkt 7 inside window [rcv_base=6..+3] out of order -> BUFFER; individual ACK 7
+[  30.656s] SEND ACK 7
+[  30.656s] RECEIVER: rcv_base=6
+[  30.740s] RECEIVER: pkt 0 inside window [rcv_base=6..+3] out of order -> BUFFER; individual ACK 0
+[  30.740s] SEND ACK 0
+[  30.740s] CHANNEL DELAY: ACK 0 +0.511s
+[  30.740s] RECEIVER: rcv_base=6
+[  30.744s] RECEIVER: pkt 1 inside window [rcv_base=6..+3] out of order -> BUFFER; individual ACK 1
+[  30.744s] SEND ACK 1
+[  30.744s] RECEIVER: rcv_base=6
+[  30.906s] SENDER: individual ACK 7 -> pkt 119 marked acknowledged
+[  30.906s] sender window=[118..121] base=118 nextseqnum=122
+[  30.994s] SENDER: individual ACK 1 -> pkt 121 marked acknowledged
+[  30.994s] sender window=[118..121] base=118 nextseqnum=122
+[  31.159s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  31.159s] SEND ACK 6
+[  31.159s] DELIVER to application: msg #118
+[  31.159s] DELIVER to application: msg #119
+[  31.159s] DELIVER to application: msg #120
+[  31.159s] DELIVER to application: msg #121
+[  31.159s] RECEIVER: rcv_base=2
+[  31.398s] TIMEOUT: pkt 118; Selective Repeat resends ONLY pkt 118
+[  31.398s] RETRANSMIT pkt 118 (seq=6)
+[  31.409s] SENDER: individual ACK 6 -> pkt 118 marked acknowledged
+[  31.409s] SEND pkt 122 (seq=2)
+[  31.409s] SEND pkt 123 (seq=3)
+[  31.409s] sender window=[120..123] base=120 nextseqnum=124
+[  31.486s] TIMEOUT: pkt 120; Selective Repeat resends ONLY pkt 120
+[  31.486s] RETRANSMIT pkt 120 (seq=0)
+[  31.501s] SENDER: individual ACK 0 -> pkt 120 marked acknowledged
+[  31.501s] SEND pkt 124 (seq=4)
+[  31.501s] SEND pkt 125 (seq=5)
+[  31.501s] CHANNEL DELAY: DATA 5 +0.449s
+[  31.501s] sender window=[122..125] base=122 nextseqnum=126
+[  31.652s] RECEIVER: pkt 6 is from the previous window (already delivered); re-ACK
+[  31.652s] SEND ACK 6
+[  31.663s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[  31.663s] SEND ACK 2
+[  31.663s] DELIVER to application: msg #122
+[  31.663s] RECEIVER: rcv_base=3
+[  31.667s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  31.667s] SEND ACK 3
+[  31.667s] CHANNEL CORRUPTION: ACK 3 (bit flipped in transit)
+[  31.667s] DELIVER to application: msg #123
+[  31.667s] RECEIVER: rcv_base=4
+[  31.740s] RECEIVER: pkt 0 is from the previous window (already delivered); re-ACK
+[  31.740s] SEND ACK 0
+[  31.740s] CHANNEL LOSS: ACK 0
+[  31.755s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[  31.755s] SEND ACK 4
+[  31.755s] DELIVER to application: msg #124
+[  31.755s] RECEIVER: rcv_base=5
+[  31.902s] SENDER: duplicate/stale ACK 6; ignored
+[  31.913s] SENDER: individual ACK 2 -> pkt 122 marked acknowledged
+[  31.913s] SEND pkt 126 (seq=6)
+[  31.913s] sender window=[123..126] base=123 nextseqnum=127
+[  31.917s] SENDER: ACK (seq=2) FAILED checksum; ignored
+[  32.005s] SENDER: individual ACK 4 -> pkt 124 marked acknowledged
+[  32.005s] sender window=[123..126] base=123 nextseqnum=127
+[  32.167s] RECEIVER: pkt 6 inside window [rcv_base=5..+3] out of order -> BUFFER; individual ACK 6
+[  32.167s] SEND ACK 6
+[  32.167s] RECEIVER: rcv_base=5
+[  32.208s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  32.208s] SEND ACK 5
+[  32.208s] DELIVER to application: msg #125
+[  32.208s] DELIVER to application: msg #126
+[  32.208s] RECEIVER: rcv_base=7
+[  32.409s] TIMEOUT: pkt 123; Selective Repeat resends ONLY pkt 123
+[  32.409s] RETRANSMIT pkt 123 (seq=3)
+[  32.417s] SENDER: individual ACK 6 -> pkt 126 marked acknowledged
+[  32.417s] sender window=[123..126] base=123 nextseqnum=127
+[  32.458s] SENDER: individual ACK 5 -> pkt 125 marked acknowledged
+[  32.458s] sender window=[123..126] base=123 nextseqnum=127
+[  32.663s] RECEIVER: pkt 3 is from the previous window (already delivered); re-ACK
+[  32.663s] SEND ACK 3
+[  32.913s] SENDER: individual ACK 3 -> pkt 123 marked acknowledged
+[  32.913s] SEND pkt 127 (seq=7)
+[  32.913s] SEND pkt 128 (seq=0)
+[  32.913s] CHANNEL DELAY: DATA 0 +0.379s
+[  32.913s] SEND pkt 129 (seq=1)
+[  32.913s] SEND pkt 130 (seq=2)
+[  32.913s] CHANNEL LOSS: DATA 2
+[  32.913s] sender window=[127..130] base=127 nextseqnum=131
+[  33.167s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  33.167s] SEND ACK 7
+[  33.167s] DELIVER to application: msg #127
+[  33.167s] RECEIVER: rcv_base=0
+[  33.175s] RECEIVER: pkt 1 inside window [rcv_base=0..+3] out of order -> BUFFER; individual ACK 1
+[  33.175s] SEND ACK 1
+[  33.175s] RECEIVER: rcv_base=0
+[  33.417s] SENDER: individual ACK 7 -> pkt 127 marked acknowledged
+[  33.417s] SEND pkt 131 (seq=3)
+[  33.417s] sender window=[128..131] base=128 nextseqnum=132
+[  33.425s] SENDER: individual ACK 1 -> pkt 129 marked acknowledged
+[  33.425s] sender window=[128..131] base=128 nextseqnum=132
+[  33.550s] RECEIVER: pkt 0 inside window [rcv_base=0..+3] in order; individual ACK 0
+[  33.550s] SEND ACK 0
+[  33.550s] DELIVER to application: msg #128
+[  33.550s] DELIVER to application: msg #129
+[  33.550s] RECEIVER: rcv_base=2
+[  33.671s] RECEIVER: pkt 3 inside window [rcv_base=2..+3] out of order -> BUFFER; individual ACK 3
+[  33.671s] SEND ACK 3
+[  33.671s] RECEIVER: rcv_base=2
+[  33.800s] SENDER: individual ACK 0 -> pkt 128 marked acknowledged
+[  33.800s] SEND pkt 132 (seq=4)
+[  33.800s] SEND pkt 133 (seq=5)
+[  33.800s] CHANNEL DELAY: DATA 5 +0.323s
+[  33.800s] sender window=[130..133] base=130 nextseqnum=134
+[  33.913s] TIMEOUT: pkt 130; Selective Repeat resends ONLY pkt 130
+[  33.913s] RETRANSMIT pkt 130 (seq=2)
+[  33.921s] SENDER: individual ACK 3 -> pkt 131 marked acknowledged
+[  33.921s] sender window=[130..133] base=130 nextseqnum=134
+[  34.054s] RECEIVER: pkt 4 inside window [rcv_base=2..+3] out of order -> BUFFER; individual ACK 4
+[  34.054s] SEND ACK 4
+[  34.054s] RECEIVER: rcv_base=2
+[  34.167s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[  34.167s] SEND ACK 2
+[  34.167s] DELIVER to application: msg #130
+[  34.167s] DELIVER to application: msg #131
+[  34.167s] DELIVER to application: msg #132
+[  34.167s] RECEIVER: rcv_base=5
+[  34.304s] SENDER: individual ACK 4 -> pkt 132 marked acknowledged
+[  34.304s] sender window=[130..133] base=130 nextseqnum=134
+[  34.381s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  34.381s] SEND ACK 5
+[  34.381s] DELIVER to application: msg #133
+[  34.381s] RECEIVER: rcv_base=6
+[  34.417s] SENDER: individual ACK 2 -> pkt 130 marked acknowledged
+[  34.417s] SEND pkt 134 (seq=6)
+[  34.417s] CHANNEL LOSS: DATA 6
+[  34.417s] SEND pkt 135 (seq=7)
+[  34.417s] CHANNEL LOSS: DATA 7
+[  34.417s] SEND pkt 136 (seq=0)
+[  34.417s] sender window=[133..136] base=133 nextseqnum=137
+[  34.631s] SENDER: individual ACK 5 -> pkt 133 marked acknowledged
+[  34.631s] SEND pkt 137 (seq=1)
+[  34.631s] sender window=[134..137] base=134 nextseqnum=138
+[  34.679s] RECEIVER: pkt 0 inside window [rcv_base=6..+3] out of order -> BUFFER; individual ACK 0
+[  34.679s] SEND ACK 0
+[  34.679s] RECEIVER: rcv_base=6
+[  34.885s] RECEIVER: pkt 1 inside window [rcv_base=6..+3] out of order -> BUFFER; individual ACK 1
+[  34.885s] SEND ACK 1
+[  34.885s] RECEIVER: rcv_base=6
+[  34.929s] SENDER: individual ACK 0 -> pkt 136 marked acknowledged
+[  34.929s] sender window=[134..137] base=134 nextseqnum=138
+[  35.135s] SENDER: individual ACK 1 -> pkt 137 marked acknowledged
+[  35.135s] sender window=[134..137] base=134 nextseqnum=138
+[  35.417s] TIMEOUT: pkt 134; Selective Repeat resends ONLY pkt 134
+[  35.417s] RETRANSMIT pkt 134 (seq=6)
+[  35.417s] TIMEOUT: pkt 135; Selective Repeat resends ONLY pkt 135
+[  35.417s] RETRANSMIT pkt 135 (seq=7)
+[  35.671s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  35.671s] SEND ACK 6
+[  35.671s] DELIVER to application: msg #134
+[  35.671s] RECEIVER: rcv_base=7
+[  35.675s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  35.675s] SEND ACK 7
+[  35.675s] DELIVER to application: msg #135
+[  35.675s] DELIVER to application: msg #136
+[  35.675s] DELIVER to application: msg #137
+[  35.675s] RECEIVER: rcv_base=2
+[  35.921s] SENDER: individual ACK 6 -> pkt 134 marked acknowledged
+[  35.921s] SEND pkt 138 (seq=2)
+[  35.921s] CHANNEL DELAY: DATA 2 +0.455s
+[  35.921s] sender window=[135..138] base=135 nextseqnum=139
+[  35.925s] SENDER: individual ACK 7 -> pkt 135 marked acknowledged
+[  35.925s] SEND pkt 139 (seq=3)
+[  35.925s] SEND pkt 140 (seq=4)
+[  35.925s] SEND pkt 141 (seq=5)
+[  35.925s] sender window=[138..141] base=138 nextseqnum=142
+[  36.179s] RECEIVER: pkt 3 inside window [rcv_base=2..+3] out of order -> BUFFER; individual ACK 3
+[  36.179s] SEND ACK 3
+[  36.179s] CHANNEL CORRUPTION: ACK 3 (bit flipped in transit)
+[  36.179s] CHANNEL DELAY: ACK 3 +0.351s
+[  36.179s] RECEIVER: rcv_base=2
+[  36.183s] RECEIVER: pkt 4 inside window [rcv_base=2..+3] out of order -> BUFFER; individual ACK 4
+[  36.183s] SEND ACK 4
+[  36.183s] RECEIVER: rcv_base=2
+[  36.187s] RECEIVER: pkt 5 inside window [rcv_base=2..+3] out of order -> BUFFER; individual ACK 5
+[  36.187s] SEND ACK 5
+[  36.187s] RECEIVER: rcv_base=2
+[  36.433s] SENDER: individual ACK 4 -> pkt 140 marked acknowledged
+[  36.433s] sender window=[138..141] base=138 nextseqnum=142
+[  36.437s] SENDER: individual ACK 5 -> pkt 141 marked acknowledged
+[  36.437s] sender window=[138..141] base=138 nextseqnum=142
+[  36.630s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[  36.630s] SEND ACK 2
+[  36.630s] DELIVER to application: msg #138
+[  36.630s] DELIVER to application: msg #139
+[  36.630s] DELIVER to application: msg #140
+[  36.630s] DELIVER to application: msg #141
+[  36.630s] RECEIVER: rcv_base=6
+[  36.780s] SENDER: ACK (seq=7) FAILED checksum; ignored
+[  36.880s] SENDER: individual ACK 2 -> pkt 138 marked acknowledged
+[  36.880s] SEND pkt 142 (seq=6)
+[  36.880s] CHANNEL LOSS: DATA 6
+[  36.880s] sender window=[139..142] base=139 nextseqnum=143
+[  36.925s] TIMEOUT: pkt 139; Selective Repeat resends ONLY pkt 139
+[  36.925s] RETRANSMIT pkt 139 (seq=3)
+[  36.925s] CHANNEL DELAY: DATA 3 +0.517s
+[  37.696s] RECEIVER: pkt 3 is from the previous window (already delivered); re-ACK
+[  37.696s] SEND ACK 3
+[  37.880s] TIMEOUT: pkt 142; Selective Repeat resends ONLY pkt 142
+[  37.880s] RETRANSMIT pkt 142 (seq=6)
+[  37.925s] TIMEOUT: pkt 139; Selective Repeat resends ONLY pkt 139
+[  37.925s] RETRANSMIT pkt 139 (seq=3)
+[  37.946s] SENDER: individual ACK 3 -> pkt 139 marked acknowledged
+[  37.946s] SEND pkt 143 (seq=7)
+[  37.946s] SEND pkt 144 (seq=0)
+[  37.946s] SEND pkt 145 (seq=1)
+[  37.946s] sender window=[142..145] base=142 nextseqnum=146
+[  38.134s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  38.134s] SEND ACK 6
+[  38.134s] DELIVER to application: msg #142
+[  38.134s] RECEIVER: rcv_base=7
+[  38.179s] RECEIVER: pkt 3 is from the previous window (already delivered); re-ACK
+[  38.179s] SEND ACK 3
+[  38.200s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  38.200s] SEND ACK 7
+[  38.200s] DELIVER to application: msg #143
+[  38.200s] RECEIVER: rcv_base=0
+[  38.204s] RECEIVER: pkt 0 inside window [rcv_base=0..+3] in order; individual ACK 0
+[  38.204s] SEND ACK 0
+[  38.204s] DELIVER to application: msg #144
+[  38.204s] RECEIVER: rcv_base=1
+[  38.208s] RECEIVER: pkt 1 inside window [rcv_base=1..+3] in order; individual ACK 1
+[  38.208s] SEND ACK 1
+[  38.208s] DELIVER to application: msg #145
+[  38.208s] RECEIVER: rcv_base=2
+[  38.384s] SENDER: individual ACK 6 -> pkt 142 marked acknowledged
+[  38.384s] SEND pkt 146 (seq=2)
+[  38.384s] CHANNEL LOSS: DATA 2
+[  38.384s] sender window=[143..146] base=143 nextseqnum=147
+[  38.429s] SENDER: duplicate/stale ACK 3; ignored
+[  38.450s] SENDER: individual ACK 7 -> pkt 143 marked acknowledged
+[  38.450s] SEND pkt 147 (seq=3)
+[  38.450s] sender window=[144..147] base=144 nextseqnum=148
+[  38.454s] SENDER: individual ACK 0 -> pkt 144 marked acknowledged
+[  38.454s] SEND pkt 148 (seq=4)
+[  38.454s] sender window=[145..148] base=145 nextseqnum=149
+[  38.458s] SENDER: individual ACK 1 -> pkt 145 marked acknowledged
+[  38.458s] SEND pkt 149 (seq=5)
+[  38.458s] sender window=[146..149] base=146 nextseqnum=150
+[  38.704s] RECEIVER: pkt 3 inside window [rcv_base=2..+3] out of order -> BUFFER; individual ACK 3
+[  38.704s] SEND ACK 3
+[  38.704s] RECEIVER: rcv_base=2
+[  38.708s] RECEIVER: pkt 4 inside window [rcv_base=2..+3] out of order -> BUFFER; individual ACK 4
+[  38.708s] SEND ACK 4
+[  38.708s] RECEIVER: rcv_base=2
+[  38.712s] RECEIVER: pkt 5 inside window [rcv_base=2..+3] out of order -> BUFFER; individual ACK 5
+[  38.712s] SEND ACK 5
+[  38.712s] RECEIVER: rcv_base=2
+[  38.954s] SENDER: individual ACK 3 -> pkt 147 marked acknowledged
+[  38.954s] sender window=[146..149] base=146 nextseqnum=150
+[  38.958s] SENDER: individual ACK 4 -> pkt 148 marked acknowledged
+[  38.958s] sender window=[146..149] base=146 nextseqnum=150
+[  38.962s] SENDER: individual ACK 5 -> pkt 149 marked acknowledged
+[  38.962s] sender window=[146..149] base=146 nextseqnum=150
+[  39.384s] TIMEOUT: pkt 146; Selective Repeat resends ONLY pkt 146
+[  39.384s] RETRANSMIT pkt 146 (seq=2)
+[  39.638s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[  39.638s] SEND ACK 2
+[  39.638s] DELIVER to application: msg #146
+[  39.638s] DELIVER to application: msg #147
+[  39.638s] DELIVER to application: msg #148
+[  39.638s] DELIVER to application: msg #149
+[  39.638s] RECEIVER: rcv_base=6
+[  39.888s] SENDER: individual ACK 2 -> pkt 146 marked acknowledged
+[  39.888s] SEND pkt 150 (seq=6)
+[  39.888s] SEND pkt 151 (seq=7)
+[  39.888s] CHANNEL LOSS: DATA 7
+[  39.888s] SEND pkt 152 (seq=0)
+[  39.888s] SEND pkt 153 (seq=1)
+[  39.888s] sender window=[150..153] base=150 nextseqnum=154
+[  40.142s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  40.142s] SEND ACK 6
+[  40.142s] DELIVER to application: msg #150
+[  40.142s] RECEIVER: rcv_base=7
+[  40.150s] RECEIVER: pkt 0 inside window [rcv_base=7..+3] out of order -> BUFFER; individual ACK 0
+[  40.150s] SEND ACK 0
+[  40.150s] RECEIVER: rcv_base=7
+[  40.154s] RECEIVER: pkt 1 inside window [rcv_base=7..+3] out of order -> BUFFER; individual ACK 1
+[  40.154s] SEND ACK 1
+[  40.154s] RECEIVER: rcv_base=7
+[  40.392s] SENDER: individual ACK 6 -> pkt 150 marked acknowledged
+[  40.392s] SEND pkt 154 (seq=2)
+[  40.392s] sender window=[151..154] base=151 nextseqnum=155
+[  40.400s] SENDER: individual ACK 0 -> pkt 152 marked acknowledged
+[  40.400s] sender window=[151..154] base=151 nextseqnum=155
+[  40.404s] SENDER: individual ACK 1 -> pkt 153 marked acknowledged
+[  40.404s] sender window=[151..154] base=151 nextseqnum=155
+[  40.646s] RECEIVER: pkt 2 inside window [rcv_base=7..+3] out of order -> BUFFER; individual ACK 2
+[  40.646s] SEND ACK 2
+[  40.646s] CHANNEL DELAY: ACK 2 +0.419s
+[  40.646s] RECEIVER: rcv_base=7
+[  40.888s] TIMEOUT: pkt 151; Selective Repeat resends ONLY pkt 151
+[  40.888s] RETRANSMIT pkt 151 (seq=7)
+[  41.142s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  41.142s] SEND ACK 7
+[  41.142s] DELIVER to application: msg #151
+[  41.142s] DELIVER to application: msg #152
+[  41.142s] DELIVER to application: msg #153
+[  41.142s] DELIVER to application: msg #154
+[  41.142s] RECEIVER: rcv_base=3
+[  41.315s] SENDER: individual ACK 2 -> pkt 154 marked acknowledged
+[  41.315s] sender window=[151..154] base=151 nextseqnum=155
+[  41.392s] SENDER: individual ACK 7 -> pkt 151 marked acknowledged
+[  41.392s] SEND pkt 155 (seq=3)
+[  41.392s] SEND pkt 156 (seq=4)
+[  41.392s] SEND pkt 157 (seq=5)
+[  41.392s] CHANNEL LOSS: DATA 5
+[  41.392s] SEND pkt 158 (seq=6)
+[  41.392s] sender window=[155..158] base=155 nextseqnum=159
+[  41.646s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  41.646s] SEND ACK 3
+[  41.646s] DELIVER to application: msg #155
+[  41.646s] RECEIVER: rcv_base=4
+[  41.650s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[  41.650s] SEND ACK 4
+[  41.650s] DELIVER to application: msg #156
+[  41.650s] RECEIVER: rcv_base=5
+[  41.658s] RECEIVER: pkt 6 inside window [rcv_base=5..+3] out of order -> BUFFER; individual ACK 6
+[  41.658s] SEND ACK 6
+[  41.658s] RECEIVER: rcv_base=5
+[  41.896s] SENDER: individual ACK 3 -> pkt 155 marked acknowledged
+[  41.896s] SEND pkt 159 (seq=7)
+[  41.896s] sender window=[156..159] base=156 nextseqnum=160
+[  41.900s] SENDER: individual ACK 4 -> pkt 156 marked acknowledged
+[  41.900s] SEND pkt 160 (seq=0)
+[  41.900s] sender window=[157..160] base=157 nextseqnum=161
+[  41.908s] SENDER: individual ACK 6 -> pkt 158 marked acknowledged
+[  41.908s] sender window=[157..160] base=157 nextseqnum=161
+[  42.150s] RECEIVER: pkt 7 inside window [rcv_base=5..+3] out of order -> BUFFER; individual ACK 7
+[  42.150s] SEND ACK 7
+[  42.150s] RECEIVER: rcv_base=5
+[  42.154s] RECEIVER: pkt 0 inside window [rcv_base=5..+3] out of order -> BUFFER; individual ACK 0
+[  42.154s] SEND ACK 0
+[  42.154s] CHANNEL CORRUPTION: ACK 0 (bit flipped in transit)
+[  42.154s] RECEIVER: rcv_base=5
+[  42.392s] TIMEOUT: pkt 157; Selective Repeat resends ONLY pkt 157
+[  42.392s] RETRANSMIT pkt 157 (seq=5)
+[  42.400s] SENDER: individual ACK 7 -> pkt 159 marked acknowledged
+[  42.400s] sender window=[157..160] base=157 nextseqnum=161
+[  42.404s] SENDER: ACK (seq=2) FAILED checksum; ignored
+[  42.646s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  42.646s] SEND ACK 5
+[  42.646s] DELIVER to application: msg #157
+[  42.646s] DELIVER to application: msg #158
+[  42.646s] DELIVER to application: msg #159
+[  42.646s] DELIVER to application: msg #160
+[  42.646s] RECEIVER: rcv_base=1
+[  42.896s] SENDER: individual ACK 5 -> pkt 157 marked acknowledged
+[  42.896s] SEND pkt 161 (seq=1)
+[  42.896s] SEND pkt 162 (seq=2)
+[  42.896s] SEND pkt 163 (seq=3)
+[  42.896s] CHANNEL CORRUPTION: DATA 3 (bit flipped in transit)
+[  42.896s] sender window=[160..163] base=160 nextseqnum=164
+[  42.900s] TIMEOUT: pkt 160; Selective Repeat resends ONLY pkt 160
+[  42.900s] RETRANSMIT pkt 160 (seq=0)
+[  42.900s] CHANNEL DELAY: DATA 0 +0.203s
+[  43.150s] RECEIVER: pkt 1 inside window [rcv_base=1..+3] in order; individual ACK 1
+[  43.150s] SEND ACK 1
+[  43.150s] DELIVER to application: msg #161
+[  43.150s] RECEIVER: rcv_base=2
+[  43.154s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[  43.154s] SEND ACK 2
+[  43.154s] DELIVER to application: msg #162
+[  43.154s] RECEIVER: rcv_base=3
+[  43.158s] RECEIVER: pkt (seq=3) FAILED checksum; discarded
+[  43.364s] RECEIVER: pkt 0 is from the previous window (already delivered); re-ACK
+[  43.364s] SEND ACK 0
+[  43.400s] SENDER: individual ACK 1 -> pkt 161 marked acknowledged
+[  43.400s] sender window=[160..163] base=160 nextseqnum=164
+[  43.404s] SENDER: individual ACK 2 -> pkt 162 marked acknowledged
+[  43.404s] sender window=[160..163] base=160 nextseqnum=164
+[  43.614s] SENDER: individual ACK 0 -> pkt 160 marked acknowledged
+[  43.614s] SEND pkt 164 (seq=4)
+[  43.614s] SEND pkt 165 (seq=5)
+[  43.614s] CHANNEL LOSS: DATA 5
+[  43.614s] SEND pkt 166 (seq=6)
+[  43.614s] sender window=[163..166] base=163 nextseqnum=167
+[  43.868s] RECEIVER: pkt 4 inside window [rcv_base=3..+3] out of order -> BUFFER; individual ACK 4
+[  43.868s] SEND ACK 4
+[  43.868s] RECEIVER: rcv_base=3
+[  43.876s] RECEIVER: pkt 6 inside window [rcv_base=3..+3] out of order -> BUFFER; individual ACK 6
+[  43.876s] SEND ACK 6
+[  43.876s] RECEIVER: rcv_base=3
+[  43.896s] TIMEOUT: pkt 163; Selective Repeat resends ONLY pkt 163
+[  43.896s] RETRANSMIT pkt 163 (seq=3)
+[  44.118s] SENDER: individual ACK 4 -> pkt 164 marked acknowledged
+[  44.118s] sender window=[163..166] base=163 nextseqnum=167
+[  44.126s] SENDER: individual ACK 6 -> pkt 166 marked acknowledged
+[  44.126s] sender window=[163..166] base=163 nextseqnum=167
+[  44.150s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  44.150s] SEND ACK 3
+[  44.150s] DELIVER to application: msg #163
+[  44.150s] DELIVER to application: msg #164
+[  44.150s] RECEIVER: rcv_base=5
+[  44.400s] SENDER: individual ACK 3 -> pkt 163 marked acknowledged
+[  44.400s] SEND pkt 167 (seq=7)
+[  44.400s] CHANNEL CORRUPTION: DATA 7 (bit flipped in transit)
+[  44.400s] SEND pkt 168 (seq=0)
+[  44.400s] CHANNEL DELAY: DATA 0 +0.517s
+[  44.400s] sender window=[165..168] base=165 nextseqnum=169
+[  44.614s] TIMEOUT: pkt 165; Selective Repeat resends ONLY pkt 165
+[  44.614s] RETRANSMIT pkt 165 (seq=5)
+[  44.654s] RECEIVER: pkt (seq=7) FAILED checksum; discarded
+[  44.868s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  44.868s] SEND ACK 5
+[  44.868s] DELIVER to application: msg #165
+[  44.868s] DELIVER to application: msg #166
+[  44.868s] RECEIVER: rcv_base=7
+[  45.118s] SENDER: individual ACK 5 -> pkt 165 marked acknowledged
+[  45.118s] SEND pkt 169 (seq=1)
+[  45.118s] SEND pkt 170 (seq=2)
+[  45.118s] sender window=[167..170] base=167 nextseqnum=171
+[  45.175s] RECEIVER: pkt 0 inside window [rcv_base=7..+3] out of order -> BUFFER; individual ACK 0
+[  45.175s] SEND ACK 0
+[  45.175s] CHANNEL DELAY: ACK 0 +0.382s
+[  45.175s] RECEIVER: rcv_base=7
+[  45.372s] RECEIVER: pkt 1 inside window [rcv_base=7..+3] out of order -> BUFFER; individual ACK 1
+[  45.372s] SEND ACK 1
+[  45.372s] CHANNEL DELAY: ACK 1 +0.244s
+[  45.372s] RECEIVER: rcv_base=7
+[  45.376s] RECEIVER: pkt 2 inside window [rcv_base=7..+3] out of order -> BUFFER; individual ACK 2
+[  45.376s] SEND ACK 2
+[  45.376s] CHANNEL DELAY: ACK 2 +0.630s
+[  45.376s] RECEIVER: rcv_base=7
+[  45.400s] TIMEOUT: pkt 167; Selective Repeat resends ONLY pkt 167
+[  45.400s] RETRANSMIT pkt 167 (seq=7)
+[  45.400s] TIMEOUT: pkt 168; Selective Repeat resends ONLY pkt 168
+[  45.400s] RETRANSMIT pkt 168 (seq=0)
+[  45.654s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  45.654s] SEND ACK 7
+[  45.654s] DELIVER to application: msg #167
+[  45.654s] DELIVER to application: msg #168
+[  45.654s] DELIVER to application: msg #169
+[  45.654s] DELIVER to application: msg #170
+[  45.654s] RECEIVER: rcv_base=3
+[  45.658s] RECEIVER: pkt 0 is from the previous window (already delivered); re-ACK
+[  45.658s] SEND ACK 0
+[  45.807s] SENDER: individual ACK 0 -> pkt 168 marked acknowledged
+[  45.807s] sender window=[167..170] base=167 nextseqnum=171
+[  45.866s] SENDER: individual ACK 1 -> pkt 169 marked acknowledged
+[  45.866s] sender window=[167..170] base=167 nextseqnum=171
+[  45.904s] SENDER: individual ACK 7 -> pkt 167 marked acknowledged
+[  45.904s] SEND pkt 171 (seq=3)
+[  45.904s] SEND pkt 172 (seq=4)
+[  45.904s] SEND pkt 173 (seq=5)
+[  45.904s] sender window=[170..173] base=170 nextseqnum=174
+[  45.908s] SENDER: duplicate/stale ACK 0; ignored
+[  46.118s] TIMEOUT: pkt 170; Selective Repeat resends ONLY pkt 170
+[  46.118s] RETRANSMIT pkt 170 (seq=2)
+[  46.158s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  46.158s] SEND ACK 3
+[  46.158s] DELIVER to application: msg #171
+[  46.158s] RECEIVER: rcv_base=4
+[  46.162s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[  46.162s] SEND ACK 4
+[  46.162s] DELIVER to application: msg #172
+[  46.162s] RECEIVER: rcv_base=5
+[  46.166s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  46.166s] SEND ACK 5
+[  46.166s] DELIVER to application: msg #173
+[  46.166s] RECEIVER: rcv_base=6
+[  46.256s] SENDER: individual ACK 2 -> pkt 170 marked acknowledged
+[  46.256s] SEND pkt 174 (seq=6)
+[  46.256s] sender window=[171..174] base=171 nextseqnum=175
+[  46.372s] RECEIVER: pkt 2 is from the previous window (already delivered); re-ACK
+[  46.372s] SEND ACK 2
+[  46.408s] SENDER: individual ACK 3 -> pkt 171 marked acknowledged
+[  46.408s] SEND pkt 175 (seq=7)
+[  46.408s] sender window=[172..175] base=172 nextseqnum=176
+[  46.412s] SENDER: individual ACK 4 -> pkt 172 marked acknowledged
+[  46.412s] SEND pkt 176 (seq=0)
+[  46.412s] sender window=[173..176] base=173 nextseqnum=177
+[  46.416s] SENDER: individual ACK 5 -> pkt 173 marked acknowledged
+[  46.416s] SEND pkt 177 (seq=1)
+[  46.416s] sender window=[174..177] base=174 nextseqnum=178
+[  46.510s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  46.510s] SEND ACK 6
+[  46.510s] DELIVER to application: msg #174
+[  46.510s] RECEIVER: rcv_base=7
+[  46.622s] SENDER: duplicate/stale ACK 2; ignored
+[  46.662s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  46.662s] SEND ACK 7
+[  46.662s] DELIVER to application: msg #175
+[  46.662s] RECEIVER: rcv_base=0
+[  46.666s] RECEIVER: pkt 0 inside window [rcv_base=0..+3] in order; individual ACK 0
+[  46.666s] SEND ACK 0
+[  46.666s] DELIVER to application: msg #176
+[  46.666s] RECEIVER: rcv_base=1
+[  46.670s] RECEIVER: pkt 1 inside window [rcv_base=1..+3] in order; individual ACK 1
+[  46.670s] SEND ACK 1
+[  46.670s] DELIVER to application: msg #177
+[  46.670s] RECEIVER: rcv_base=2
+[  46.760s] SENDER: individual ACK 6 -> pkt 174 marked acknowledged
+[  46.760s] SEND pkt 178 (seq=2)
+[  46.760s] sender window=[175..178] base=175 nextseqnum=179
+[  46.912s] SENDER: individual ACK 7 -> pkt 175 marked acknowledged
+[  46.912s] SEND pkt 179 (seq=3)
+[  46.912s] sender window=[176..179] base=176 nextseqnum=180
+[  46.916s] SENDER: individual ACK 0 -> pkt 176 marked acknowledged
+[  46.916s] SEND pkt 180 (seq=4)
+[  46.916s] sender window=[177..180] base=177 nextseqnum=181
+[  46.920s] SENDER: individual ACK 1 -> pkt 177 marked acknowledged
+[  46.920s] SEND pkt 181 (seq=5)
+[  46.920s] sender window=[178..181] base=178 nextseqnum=182
+[  47.014s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[  47.014s] SEND ACK 2
+[  47.014s] DELIVER to application: msg #178
+[  47.014s] RECEIVER: rcv_base=3
+[  47.166s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  47.166s] SEND ACK 3
+[  47.166s] CHANNEL LOSS: ACK 3
+[  47.166s] DELIVER to application: msg #179
+[  47.166s] RECEIVER: rcv_base=4
+[  47.170s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[  47.170s] SEND ACK 4
+[  47.170s] DELIVER to application: msg #180
+[  47.170s] RECEIVER: rcv_base=5
+[  47.174s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  47.174s] SEND ACK 5
+[  47.174s] DELIVER to application: msg #181
+[  47.174s] RECEIVER: rcv_base=6
+[  47.264s] SENDER: individual ACK 2 -> pkt 178 marked acknowledged
+[  47.264s] SEND pkt 182 (seq=6)
+[  47.264s] CHANNEL LOSS: DATA 6
+[  47.264s] sender window=[179..182] base=179 nextseqnum=183
+[  47.420s] SENDER: individual ACK 4 -> pkt 180 marked acknowledged
+[  47.420s] sender window=[179..182] base=179 nextseqnum=183
+[  47.424s] SENDER: individual ACK 5 -> pkt 181 marked acknowledged
+[  47.424s] sender window=[179..182] base=179 nextseqnum=183
+[  47.912s] TIMEOUT: pkt 179; Selective Repeat resends ONLY pkt 179
+[  47.912s] RETRANSMIT pkt 179 (seq=3)
+[  48.166s] RECEIVER: pkt 3 is from the previous window (already delivered); re-ACK
+[  48.166s] SEND ACK 3
+[  48.264s] TIMEOUT: pkt 182; Selective Repeat resends ONLY pkt 182
+[  48.264s] RETRANSMIT pkt 182 (seq=6)
+[  48.416s] SENDER: individual ACK 3 -> pkt 179 marked acknowledged
+[  48.416s] SEND pkt 183 (seq=7)
+[  48.416s] SEND pkt 184 (seq=0)
+[  48.416s] SEND pkt 185 (seq=1)
+[  48.416s] sender window=[182..185] base=182 nextseqnum=186
+[  48.518s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  48.518s] SEND ACK 6
+[  48.518s] DELIVER to application: msg #182
+[  48.518s] RECEIVER: rcv_base=7
+[  48.670s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  48.670s] SEND ACK 7
+[  48.670s] DELIVER to application: msg #183
+[  48.670s] RECEIVER: rcv_base=0
+[  48.674s] RECEIVER: pkt 0 inside window [rcv_base=0..+3] in order; individual ACK 0
+[  48.674s] SEND ACK 0
+[  48.674s] DELIVER to application: msg #184
+[  48.674s] RECEIVER: rcv_base=1
+[  48.678s] RECEIVER: pkt 1 inside window [rcv_base=1..+3] in order; individual ACK 1
+[  48.678s] SEND ACK 1
+[  48.678s] DELIVER to application: msg #185
+[  48.678s] RECEIVER: rcv_base=2
+[  48.768s] SENDER: individual ACK 6 -> pkt 182 marked acknowledged
+[  48.768s] SEND pkt 186 (seq=2)
+[  48.768s] sender window=[183..186] base=183 nextseqnum=187
+[  48.920s] SENDER: individual ACK 7 -> pkt 183 marked acknowledged
+[  48.920s] SEND pkt 187 (seq=3)
+[  48.920s] sender window=[184..187] base=184 nextseqnum=188
+[  48.924s] SENDER: individual ACK 0 -> pkt 184 marked acknowledged
+[  48.924s] SEND pkt 188 (seq=4)
+[  48.924s] sender window=[185..188] base=185 nextseqnum=189
+[  48.928s] SENDER: individual ACK 1 -> pkt 185 marked acknowledged
+[  48.928s] SEND pkt 189 (seq=5)
+[  48.928s] sender window=[186..189] base=186 nextseqnum=190
+[  49.022s] RECEIVER: pkt 2 inside window [rcv_base=2..+3] in order; individual ACK 2
+[  49.022s] SEND ACK 2
+[  49.022s] DELIVER to application: msg #186
+[  49.022s] RECEIVER: rcv_base=3
+[  49.174s] RECEIVER: pkt 3 inside window [rcv_base=3..+3] in order; individual ACK 3
+[  49.174s] SEND ACK 3
+[  49.174s] DELIVER to application: msg #187
+[  49.174s] RECEIVER: rcv_base=4
+[  49.178s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[  49.178s] SEND ACK 4
+[  49.178s] DELIVER to application: msg #188
+[  49.178s] RECEIVER: rcv_base=5
+[  49.182s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  49.182s] SEND ACK 5
+[  49.182s] DELIVER to application: msg #189
+[  49.182s] RECEIVER: rcv_base=6
+[  49.272s] SENDER: individual ACK 2 -> pkt 186 marked acknowledged
+[  49.272s] SEND pkt 190 (seq=6)
+[  49.272s] sender window=[187..190] base=187 nextseqnum=191
+[  49.424s] SENDER: individual ACK 3 -> pkt 187 marked acknowledged
+[  49.424s] SEND pkt 191 (seq=7)
+[  49.424s] sender window=[188..191] base=188 nextseqnum=192
+[  49.428s] SENDER: individual ACK 4 -> pkt 188 marked acknowledged
+[  49.428s] SEND pkt 192 (seq=0)
+[  49.428s] CHANNEL DELAY: DATA 0 +0.585s
+[  49.428s] sender window=[189..192] base=189 nextseqnum=193
+[  49.432s] SENDER: individual ACK 5 -> pkt 189 marked acknowledged
+[  49.432s] SEND pkt 193 (seq=1)
+[  49.432s] sender window=[190..193] base=190 nextseqnum=194
+[  49.526s] RECEIVER: pkt 6 inside window [rcv_base=6..+3] in order; individual ACK 6
+[  49.526s] SEND ACK 6
+[  49.526s] DELIVER to application: msg #190
+[  49.526s] RECEIVER: rcv_base=7
+[  49.678s] RECEIVER: pkt 7 inside window [rcv_base=7..+3] in order; individual ACK 7
+[  49.678s] SEND ACK 7
+[  49.678s] DELIVER to application: msg #191
+[  49.678s] RECEIVER: rcv_base=0
+[  49.686s] RECEIVER: pkt 1 inside window [rcv_base=0..+3] out of order -> BUFFER; individual ACK 1
+[  49.686s] SEND ACK 1
+[  49.686s] CHANNEL DELAY: ACK 1 +0.635s
+[  49.686s] RECEIVER: rcv_base=0
+[  49.776s] SENDER: individual ACK 6 -> pkt 190 marked acknowledged
+[  49.776s] SEND pkt 194 (seq=2)
+[  49.776s] sender window=[191..194] base=191 nextseqnum=195
+[  49.928s] SENDER: individual ACK 7 -> pkt 191 marked acknowledged
+[  49.928s] SEND pkt 195 (seq=3)
+[  49.928s] sender window=[192..195] base=192 nextseqnum=196
+[  50.030s] RECEIVER: pkt 2 inside window [rcv_base=0..+3] out of order -> BUFFER; individual ACK 2
+[  50.030s] SEND ACK 2
+[  50.030s] RECEIVER: rcv_base=0
+[  50.182s] RECEIVER: pkt 3 inside window [rcv_base=0..+3] out of order -> BUFFER; individual ACK 3
+[  50.182s] SEND ACK 3
+[  50.182s] CHANNEL DELAY: ACK 3 +0.627s
+[  50.182s] RECEIVER: rcv_base=0
+[  50.267s] RECEIVER: pkt 0 inside window [rcv_base=0..+3] in order; individual ACK 0
+[  50.267s] SEND ACK 0
+[  50.267s] DELIVER to application: msg #192
+[  50.267s] DELIVER to application: msg #193
+[  50.267s] DELIVER to application: msg #194
+[  50.267s] DELIVER to application: msg #195
+[  50.267s] RECEIVER: rcv_base=4
+[  50.280s] SENDER: individual ACK 2 -> pkt 194 marked acknowledged
+[  50.280s] sender window=[192..195] base=192 nextseqnum=196
+[  50.428s] TIMEOUT: pkt 192; Selective Repeat resends ONLY pkt 192
+[  50.428s] RETRANSMIT pkt 192 (seq=0)
+[  50.432s] TIMEOUT: pkt 193; Selective Repeat resends ONLY pkt 193
+[  50.432s] RETRANSMIT pkt 193 (seq=1)
+[  50.517s] SENDER: individual ACK 0 -> pkt 192 marked acknowledged
+[  50.517s] SEND pkt 196 (seq=4)
+[  50.517s] sender window=[193..196] base=193 nextseqnum=197
+[  50.570s] SENDER: individual ACK 1 -> pkt 193 marked acknowledged
+[  50.570s] SEND pkt 197 (seq=5)
+[  50.570s] CHANNEL DELAY: DATA 5 +0.527s
+[  50.570s] SEND pkt 198 (seq=6)
+[  50.570s] sender window=[195..198] base=195 nextseqnum=199
+[  50.682s] RECEIVER: pkt 0 is from the previous window (already delivered); re-ACK
+[  50.682s] SEND ACK 0
+[  50.686s] RECEIVER: pkt 1 is from the previous window (already delivered); re-ACK
+[  50.686s] SEND ACK 1
+[  50.686s] CHANNEL CORRUPTION: ACK 1 (bit flipped in transit)
+[  50.771s] RECEIVER: pkt 4 inside window [rcv_base=4..+3] in order; individual ACK 4
+[  50.771s] SEND ACK 4
+[  50.771s] DELIVER to application: msg #196
+[  50.771s] RECEIVER: rcv_base=5
+[  50.828s] RECEIVER: pkt 6 inside window [rcv_base=5..+3] out of order -> BUFFER; individual ACK 6
+[  50.828s] SEND ACK 6
+[  50.828s] RECEIVER: rcv_base=5
+[  50.928s] TIMEOUT: pkt 195; Selective Repeat resends ONLY pkt 195
+[  50.928s] RETRANSMIT pkt 195 (seq=3)
+[  50.932s] SENDER: duplicate/stale ACK 0; ignored
+[  50.936s] SENDER: ACK (seq=5) FAILED checksum; ignored
+[  51.021s] SENDER: individual ACK 4 -> pkt 196 marked acknowledged
+[  51.021s] sender window=[195..198] base=195 nextseqnum=199
+[  51.058s] SENDER: individual ACK 3 -> pkt 195 marked acknowledged
+[  51.058s] SEND pkt 199 (seq=7)
+[  51.058s] sender window=[197..199] base=197 nextseqnum=200
+[  51.078s] SENDER: individual ACK 6 -> pkt 198 marked acknowledged
+[  51.078s] sender window=[197..199] base=197 nextseqnum=200
+[  51.182s] RECEIVER: pkt 3 is from the previous window (already delivered); re-ACK
+[  51.182s] SEND ACK 3
+[  51.312s] RECEIVER: pkt 7 inside window [rcv_base=5..+3] out of order -> BUFFER; individual ACK 7
+[  51.312s] SEND ACK 7
+[  51.312s] RECEIVER: rcv_base=5
+[  51.352s] RECEIVER: pkt 5 inside window [rcv_base=5..+3] in order; individual ACK 5
+[  51.352s] SEND ACK 5
+[  51.352s] DELIVER to application: msg #197
+[  51.352s] DELIVER to application: msg #198
+[  51.352s] DELIVER to application: msg #199
+[  51.352s] RECEIVER: rcv_base=0
+[  51.432s] SENDER: duplicate/stale ACK 3; ignored
+[  51.562s] SENDER: individual ACK 7 -> pkt 199 marked acknowledged
+[  51.562s] sender window=[197..199] base=197 nextseqnum=200
+[  51.570s] TIMEOUT: pkt 197; Selective Repeat resends ONLY pkt 197
+[  51.570s] RETRANSMIT pkt 197 (seq=5)
+[  51.602s] SENDER: individual ACK 5 -> pkt 197 marked acknowledged
+[  51.602s] sender window=[200..199] base=200 nextseqnum=200
+[  51.602s] COMPLETE delivered_correct=200/200 tx=251 retx=51 elapsed=51.602s

@@ -21,6 +21,7 @@ def checksum(data: bytes) -> int:
 # 'uid' is simulation metadata (absolute packet number), NOT part of the wire header/checksum.
 # It models the usual assumption that the network never delivers a packet older than one
 # sequence-number cycle (maximum packet lifetime); see README, "Assumptions".
+
 def make_data(seq, payload, uid):
     return {"type": "DATA", "seq": seq, "uid": uid, "payload": payload,
             "cksum": checksum(seq.to_bytes(2, "big") + payload)}
